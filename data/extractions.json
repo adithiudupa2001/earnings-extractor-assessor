@@ -3163,5 +3163,143 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/0001213900-26-124660-index.htm",
     "saved_at": "2026-12-02T06:08:21+08:00"
+  },
+  {
+    "cik": "1653482",
+    "company": "Gitlab Inc.",
+    "accession": "0001628280-26-076476",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 293.608,
+        "unit": "USD millions",
+        "quote": "Total revenue | 293,608 | 244,353"
+      },
+      "operating_income": {
+        "value": -41.116,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (41,116)"
+      },
+      "net_income": {
+        "value": -19.496,
+        "unit": "USD millions",
+        "quote": "Net loss attributable to GitLab | $ | (19,496)"
+      },
+      "diluted_eps": {
+        "value": -0.12,
+        "unit": "USD per share",
+        "quote": "Net loss per share attributable to GitLab Class A and Class B common stockholders, basic and diluted: | $ | (0.12)"
+      }
+    },
+    "guidance": {
+      "text": "GitLab expects fourth-quarter revenue of $312 million to $314 million, and $1,156 million to $1,158 million for fiscal year 2027.",
+      "quote": "Revenue | $312 - $314 | $1,156 - $1,158"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the third quarter was a record bookings quarter, with Net ARR growth of 56% year on year.",
+        "quote": "Q3 was a record bookings quarter, with 56% Net ARR growth year-over-year, our second consecutive quarter of acceleration"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CFO says revenue was $293.6 million, up 20.2% year on year and 4.1% ahead of guidance.",
+        "quote": "GitLab delivered an exceptional quarter with revenue of $293.6 million, up 20.2% year-over-year and 4.1% ahead of our guidance."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The CFO says profitability was better than the company expected.",
+        "quote": "Profitability also exceeded our expectations"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CFO says the company has raised its full-year revenue outlook again.",
+        "quote": "Stronger customer acquisition, expansion and Flex adoption reinforce our confidence in the business and support another increase to our full-year revenue outlook."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it a record bookings quarter and the CFO calls it exceptional, with a raised revenue outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1653482-0001628280-26-076476.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gitlab-ex99120261031fy27.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/0001628280-26-076476-index.htm",
+    "saved_at": "2026-12-03T06:08:31+08:00"
+  },
+  {
+    "cik": "1327688",
+    "company": "OOMA INC",
+    "accession": "0001327688-26-000023",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 86.12,
+        "unit": "USD millions",
+        "quote": "Total revenue | 86,120 | 67,625"
+      },
+      "operating_income": {
+        "value": 4.551,
+        "unit": "USD millions",
+        "quote": "Income from operations | 4,551 | 1,292"
+      },
+      "net_income": {
+        "value": 3.726,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 3,726 | $ | 1,393"
+      },
+      "diluted_eps": {
+        "value": 0.13,
+        "unit": "USD per share",
+        "quote": "GAAP net income was $3.7 million, or $0.13 per diluted share"
+      }
+    },
+    "guidance": {
+      "text": "Ooma expects fourth-quarter fiscal 2027 total revenue of $86.3 million to $86.9 million.",
+      "quote": "Total revenue in the range of $86.3 million to $86.9 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says revenue grew 27% year on year to $86.1 million and non-GAAP net income rose 36% to $10.4 million.",
+        "quote": "Ooma delivered outstanding results in fiscal Q3, with strong growth in both revenue, which was up 27% year over year to $86.1 million, and non-GAAP net income, which was up 36% year over year to $10.4 million"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says adjusted EBITDA was a record $12.6 million, up 47% year on year.",
+        "quote": "We also achieved record adjusted EBITDA in Q3 of $12.6 million, up 47% year over year."
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The CEO says AirDial services revenue grew 75% year on year.",
+        "quote": "Our significant growth of Ooma AirDial continued in Q3, with AirDial services revenue up 75% over the same quarter a year ago."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company has good momentum across all major areas of its business.",
+        "quote": "Looking forward, we continue to believe we have good momentum across all major areas of our business"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the results outstanding, cites record adjusted EBITDA and speaks of good momentum."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1327688-0001327688-26-000023.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/ooma-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/0001327688-26-000023-index.htm",
+    "saved_at": "2026-12-03T06:08:31+08:00"
   }
 ]
