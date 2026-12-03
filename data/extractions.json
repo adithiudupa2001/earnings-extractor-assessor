@@ -3301,5 +3301,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/ooma-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/0001327688-26-000023-index.htm",
     "saved_at": "2026-12-03T06:08:31+08:00"
+  },
+  {
+    "cik": "813298",
+    "company": "DESTINATION XL GROUP, INC.",
+    "accession": "0001193125-26-485982",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 97.684,
+        "unit": "USD millions",
+        "quote": "Sales | $ | 97,684"
+      },
+      "operating_income": {
+        "value": -11.148,
+        "unit": "USD millions",
+        "quote": "Operating loss | (11,148 | )"
+      },
+      "net_income": {
+        "value": -11.22,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (11,220 | )"
+      },
+      "diluted_eps": {
+        "value": -0.2,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.20 | )"
+      }
+    },
+    "guidance": {
+      "text": "The company expects capital expenditures for fiscal 2026 of $8.0 million to $10.0 million, net of tenant incentives.",
+      "quote": "We expect our capital expenditures for fiscal 2026 to range from $8.0 million to $10.0 million, net of tenant incentives"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "September was the strongest month for comparable sales in three years, with better conversion and higher spend per transaction.",
+        "quote": "Our third quarter results reflected encouraging momentum in September, which represented our strongest monthly comparable sales performance in three years and reflected improvements in conversion and higher dollars per transaction."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Traffic softened in October in stores and online because of macroeconomic factors, pressuring sales.",
+        "quote": "Traffic softened in October across both our stores and digital channels, driven by several macroeconomic factors beyond our control that created pressure on sales"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The company is increasing targeted marketing spending while managing inventory, margins, expenses and cash with discipline.",
+        "quote": "We are increasing targeted marketing investments to attract new and returning customers while continuing to manage inventory, margins, expenses, and cash with discipline"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "Management expects its strategy to increase traffic and market share and to improve profitability.",
+        "quote": "We expect these efforts to increase traffic and market share, improve profitability, and create value for our stockholders"
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The interim CEO says October traffic softened and that reversing the decline in traffic is the highest priority, while pointing to a strong foundation."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/813298-0001193125-26-485982.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526485982/dxlg-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526485982/0001193125-26-485982-index.htm",
+    "saved_at": "2026-12-04T06:08:43+08:00"
+  },
+  {
+    "cik": "1640147",
+    "company": "Snowflake Inc.",
+    "accession": "0001640147-26-000046",
+    "release_date": "2026-12-02",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1735.375,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 1,735,375"
+      },
+      "operating_income": {
+        "value": -224.513,
+        "unit": "USD millions",
+        "quote": "Operating loss | (224,513)"
+      },
+      "net_income": {
+        "value": -228.789,
+        "unit": "USD millions",
+        "quote": "Net loss attributable to Snowflake Inc. | $ | (228,789)"
+      },
+      "diluted_eps": {
+        "value": -0.65,
+        "unit": "USD per share",
+        "quote": "Net loss per share attributable to Snowflake Inc. common stockholders—basic and diluted | $ | (0.65)"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2027, Snowflake expects product revenue of $1,719 million to $1,724 million, 40% to 41% growth year on year.",
+      "quote": "Product revenue of $1,719 million to $1,724 million, representing 40% to 41% year-over-year growth"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Growth accelerated for the fourth quarter in a row, with product revenue up 45% year on year to $1.68 billion, from 29% growth a year ago.",
+        "quote": "Snowflake accelerated for the fourth straight quarter, growing product revenue 45% year-over-year to $1.68 billion, up from 29% a year ago"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The company is landing new customers, ramping them faster and expanding existing customer relationships.",
+        "quote": "We’re landing new customers, ramping them faster, and expanding relationships with our existing customers."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The first-party AI products are bringing new users and workloads, with CoWork in over 8,500 accounts.",
+        "quote": "Our first-party AI products, CoCo and CoWork, are bringing entirely new users and workloads to the Snowflake platform, with CoWork now in over 8,500 accounts."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes accelerating growth, strong customer expansion and a strong AI flywheel, and names no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1640147-0001640147-26-000046.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/0001640147-26-000046-index.htm",
+    "saved_at": "2026-12-04T06:08:43+08:00"
   }
 ]
