@@ -6763,5 +6763,137 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-04T06:37:32+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-04-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 6,
+      "total": 6,
+      "failures": []
+    },
+    "counts": {
+      "to_assess": 6,
+      "checked": 6,
+      "rechecks": 4,
+      "confirmed": 0,
+      "mismatch": 0,
+      "cannot_check": 24
+    },
+    "companies": [
+      {
+        "cik": "885245",
+        "company": "BUCKLE INC",
+        "accession": "0000885245-26-000041",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "47217",
+        "company": "HP INC",
+        "accession": "0000047217-26-000054",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "2145371",
+        "company": "Quantum Space, Inc.",
+        "accession": "0001213900-26-124660",
+        "period_label": "merger filing with audited statements for the year 2025, no quarterly results",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 3
+        }
+      },
+      {
+        "cik": "1327688",
+        "company": "OOMA INC",
+        "accession": "0001327688-26-000023",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "813298",
+        "company": "DESTINATION XL GROUP, INC.",
+        "accession": "0001193125-26-485982",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 2,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1640147",
+        "company": "Snowflake Inc.",
+        "accession": "0001640147-26-000046",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      }
+    ],
+    "headline": "Checked 6 extractions: 0 figures confirmed, 0 mismatches, 24 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-04T06:08:43+08:00",
+      "watch_brief": "briefs/2026-12-04-watch.md",
+      "brief_says": 37,
+      "saved_for_run": 37,
+      "match": true
+    },
+    "offline": false
   }
 ]
