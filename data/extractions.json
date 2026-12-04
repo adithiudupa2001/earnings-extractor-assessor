@@ -3433,5 +3433,112 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/0001640147-26-000046-index.htm",
     "saved_at": "2026-12-04T06:08:43+08:00"
+  },
+  {
+    "cik": "1734722",
+    "company": "UiPath, Inc.",
+    "accession": "0001734722-26-000053",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 461.446,
+        "unit": "USD millions",
+        "quote": "Total revenue | 461,446"
+      },
+      "operating_income": {
+        "value": 79.914,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | 79,914"
+      },
+      "net_income": {
+        "value": 97.888,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 97,888"
+      },
+      "diluted_eps": {
+        "value": 0.18,
+        "unit": "USD per share",
+        "quote": "Net income per share, diluted | $ | 0.18"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2027, UiPath expects revenue of $502 million to $507 million.",
+      "quote": "Revenue in the range of $502 million to $507 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says the company exceeded guidance on all metrics, with revenue and ARR growth of 12%.",
+        "quote": "exceeding guidance across all metrics, delivering revenue and ARR growth of 12%"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CFO says non-GAAP operating margin expanded by more than 700 basis points year on year.",
+        "quote": "expanding non-GAAP operating margin by more than 700 basis points year-over-year"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO says the fourth-quarter outlook reflects larger foreign exchange headwinds and a more dynamic macroeconomic environment.",
+        "quote": "Our fourth quarter outlook reflects meaningful incremental foreign exchange headwinds since our last earnings call, as well as an increasingly dynamic macroeconomic environment."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says the platform delivered today is the most complete in the company's history.",
+        "quote": "is the most complete in our history"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management stresses beating guidance and wider margins, but the CFO names foreign exchange headwinds and a more dynamic economy in the outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1734722-0001734722-26-000053.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261031xex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/0001734722-26-000053-index.htm",
+    "saved_at": "2026-12-05T06:08:34+08:00"
+  },
+  {
+    "cik": "1851484",
+    "company": "CITIUS ONCOLOGY, INC.",
+    "accession": "0001213900-26-126483",
+    "release_date": "2026-12-03",
+    "period_end": "2026-11-30",
+    "period_label": "preliminary unit sales for November 2026, no quarterly results",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says institutional vial orders and wholesaler purchases of LYMPHIR rose for the second month in a row this quarter.",
+        "quote": "For the second consecutive month this quarter, institutional vial orders and wholesaler purchases of LYMPHIR have risen"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says unit sales so far this fiscal quarter already exceed the whole of the previous fiscal quarter.",
+        "quote": "with one month remaining in our fiscal first quarter of 2027, unit sales have already surpassed the full fiscal fourth quarter of 2026"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of growing demand and the highest monthly unit sales since launch; the release adds that one month may not show the full quarter."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1851484-0001213900-26-126483.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/ea031442301ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/0001213900-26-126483-index.htm",
+    "saved_at": "2026-12-05T06:08:34+08:00"
   }
 ]
