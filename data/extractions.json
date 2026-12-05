@@ -3540,5 +3540,27 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/ea031442301ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/0001213900-26-126483-index.htm",
     "saved_at": "2026-12-05T06:08:34+08:00"
+  },
+  {
+    "cik": "710752",
+    "company": "SABINE ROYALTY TRUST",
+    "accession": "0001193125-26-487939",
+    "release_date": "2026-12-04",
+    "period_end": "2026-09-30",
+    "period_label": "monthly distribution declared 4 December 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/710752-0001193125-26-487939.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/sbr-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/0001193125-26-487939-index.htm",
+    "saved_at": "2026-12-06T06:08:35+08:00"
   }
 ]
