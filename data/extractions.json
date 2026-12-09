@@ -3694,5 +3694,131 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/exh_991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/0001171843-26-007941-index.htm",
     "saved_at": "2026-12-09T06:07:45+08:00"
+  },
+  {
+    "cik": "821002",
+    "company": "G III APPAREL GROUP LTD /DE/",
+    "accession": "0001104659-26-135408",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 932.585,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 932,585"
+      },
+      "operating_income": {
+        "value": 74.826,
+        "unit": "USD millions",
+        "quote": "Operating profit | 74,826"
+      },
+      "net_income": {
+        "value": 39.944,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 39,944"
+      },
+      "diluted_eps": {
+        "value": 0.92,
+        "unit": "USD per share",
+        "quote": "Net income for the third quarter ended October 31, 2026 was $39.9 million, or $0.92 per diluted share"
+      }
+    },
+    "guidance": {
+      "text": "G-III expects net sales of about $2.85 billion for fiscal 2027, including about $160 million from Marc Jacobs.",
+      "quote": "Net sales for fiscal 2027 are expected to be approximately $2.85 billion, including approximately $160 million in sales from Marc Jacobs."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says third-quarter earnings were strong and beat guidance when Marc Jacobs is left out.",
+        "quote": "We delivered strong third-quarter earnings, exceeding our guidance excluding the impact of Marc Jacobs."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says sales were in line with expectations, helped by the go-forward portfolio.",
+        "quote": "Sales were in line with our expectations, supported by momentum across our go-forward portfolio"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the outlook for the fourth quarter is more cautious, mainly because of softer demand for cold-weather products.",
+        "quote": "reflect a more cautious outlook for the fourth quarter, primarily due to softer demand for cold-weather products and the ongoing dynamic consumer environment in both the U.S. and Europe"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls the quarter strong but describes a more cautious fourth-quarter outlook because of softer cold-weather demand."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/821002-0001104659-26-135408.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/giii-ex99d1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/0001104659-26-135408-index.htm",
+    "saved_at": "2026-12-10T06:07:41+08:00"
+  },
+  {
+    "cik": "56679",
+    "company": "KORN FERRY",
+    "accession": "0000056679-26-000042",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 904.704,
+        "unit": "USD millions",
+        "quote": "Total revenue | 904,704 | 764,622"
+      },
+      "operating_income": {
+        "value": 78.793,
+        "unit": "USD millions",
+        "quote": "Operating income | 78,793"
+      },
+      "net_income": {
+        "value": 43.381,
+        "unit": "USD millions",
+        "quote": "Net income attributable to Korn Ferry | $ | 43,381"
+      },
+      "diluted_eps": {
+        "value": 0.8,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 0.80"
+      }
+    },
+    "guidance": {
+      "text": "Korn Ferry expects third-quarter fiscal 2027 fee revenue of between $885 million and $915 million.",
+      "quote": "Q3 FY’27 fee revenue is expected to be in the range of $885 million and $915 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Second-quarter fee revenue rose 17% on the previous quarter to $887.8 million, the seventh consecutive quarter of growth.",
+        "quote": "Q2 FY'27 fee revenue increased 17% quarter sequential at actual and 18% at constant currency to $887.8 million, marking our seventh consecutive quarter of strong year-over-year top-line growth."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Net income attributable to Korn Ferry fell mainly because integration and acquisition costs for AMS rose.",
+        "quote": "Net income attributable to Korn Ferry and margin decreased primarily due to an increase in integration/acquisition costs relating to the acquisition of AMS."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the company's breadth, revenue streams and scale position it for a greater opportunity in the year ahead.",
+        "quote": "As we look to the year ahead, I believe our breadth of capabilities, expanding revenue streams, resilient business model and scale position us to capture an even greater opportunity."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the growth a testament to the company and says it is positioned to capture an even greater opportunity."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/56679-0000056679-26-000042.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/kfy-20261031xex991q2fy27seq.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/0000056679-26-000042-index.htm",
+    "saved_at": "2026-12-10T06:07:41+08:00"
   }
 ]
