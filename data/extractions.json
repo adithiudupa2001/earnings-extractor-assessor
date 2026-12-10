@@ -3820,5 +3820,134 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/kfy-20261031xex991q2fy27seq.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/0000056679-26-000042-index.htm",
     "saved_at": "2026-12-10T06:07:41+08:00"
+  },
+  {
+    "cik": "807882",
+    "company": "JACK IN THE BOX INC",
+    "accession": "0000807882-26-000109",
+    "release_date": "2026-12-09",
+    "period_end": "2026-09-27",
+    "period_label": "quarter ended 27 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 253.4,
+        "unit": "USD millions",
+        "quote": "Total revenues decreased 0.5% in the fourth quarter of 2026 to $253.4 million, as compared to $254.8 million in the prior year fourth quarter."
+      },
+      "operating_income": {
+        "value": 28.65,
+        "unit": "USD millions",
+        "quote": "Earnings from operations | 28,650"
+      },
+      "net_income": {
+        "value": 3.468,
+        "unit": "USD millions",
+        "quote": "Net earnings (loss) | $ | 3,468"
+      },
+      "diluted_eps": {
+        "value": 0.18,
+        "unit": "USD per share",
+        "quote": "Net earnings (loss) per share - diluted (1) | $ | 0.18"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2027, the company expects same-store sales to rise by a low single-digit percentage on a comparable 53-week basis.",
+      "quote": "Same Store Sales increase of low single digit percent vs. fiscal year 2026 on a comparable 53-week basis"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The interim CEO is encouraged by positive same-store sales in the fourth quarter but sees significant work ahead.",
+        "quote": "We are encouraged by positive same-store sales in the fourth quarter, but we recognize there is significant work ahead as we position Jack in the Box for its next chapter"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The new President's expertise is expected to help restore same-store sales growth and improve profitability.",
+        "quote": "we have added leadership and operational expertise that will be instrumental in restoring consistent same-store sales growth, improving profitability, and strengthening execution across the system"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Entering fiscal 2027, management says it has a clearer view of the opportunities and challenges ahead.",
+        "quote": "As we enter fiscal 2027, we have a clearer view of the opportunities and challenges ahead, and we are committed to making the right decisions for the long-term health of the brand."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The interim CEO welcomes positive same-store sales but stresses the significant work ahead and the challenges facing the brand."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/807882-0000807882-26-000109.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/807882/000080788226000109/ex991-q426earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/807882/000080788226000109/0000807882-26-000109-index.htm",
+    "saved_at": "2026-12-11T06:12:18+08:00"
+  },
+  {
+    "cik": "39020",
+    "company": "FREQUENCY ELECTRONICS INC",
+    "accession": "0001185185-26-005898",
+    "release_date": "2026-12-09",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 23.095,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 23,095"
+      },
+      "operating_income": {
+        "value": 6.293,
+        "unit": "USD millions",
+        "quote": "Operating income | 6,293"
+      },
+      "net_income": {
+        "value": 5.218,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 5,218"
+      },
+      "diluted_eps": {
+        "value": 0.46,
+        "unit": "USD per share",
+        "quote": "Basic and diluted income per share | $ | 0.46"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says quarterly revenue of $23.1 million rose 35% on a year ago and nearly equalled last quarter's record.",
+        "quote": "I am very pleased to announce another strong quarter, as we generated $23.1 million in revenue, up 35% year-over-year and nearly equaling the all-time record we set last quarter."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin was a record 56%, up 18 points on a year ago and 10 points on last quarter.",
+        "quote": "Our gross margin was a record 56%, up 18 points year-over-year and 10 points sequentially."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Operating margin was a record 27%, up 17 points on a year ago and 5 points on last quarter.",
+        "quote": "our operating margin was a record 27%, up 17 points year-over-year and 5 points sequentially."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO is more confident the company will meet or exceed its fiscal 2029 revenue target of $150 million.",
+        "quote": "gives us further confidence that we will meet or exceed the Fiscal 2029 revenue target of $150 million or better"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes a strong quarter with record margins and growing confidence in the company's long-range targets."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/39020-0001185185-26-005898.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/feimex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/0001185185-26-005898-index.htm",
+    "saved_at": "2026-12-11T06:12:18+08:00"
   }
 ]

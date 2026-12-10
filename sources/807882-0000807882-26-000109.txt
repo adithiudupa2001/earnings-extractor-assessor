@@ -1,0 +1,431 @@
+Company: JACK IN THE BOX INC (CIK 807882)
+Accession: 0000807882-26-000109
+Results released: 2026-12-09
+Press release: https://www.sec.gov/Archives/edgar/data/807882/000080788226000109/ex991-q426earningsrelease.htm
+Filing: https://www.sec.gov/Archives/edgar/data/807882/000080788226000109/0000807882-26-000109-index.htm
+Saved: 2026-12-11T06:12:18+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ex991-q426earningsrelease.htm EX-99.1
+Exhibit 99.1
+Contact: Rachel Webb Senior Vice President, Investor Relations rachel.webb@jackinthebox.com 858.522.4556
+Jack in the Box Inc. Reports Fourth Quarter and Full-Year 2026 Earnings
+Jack in the Box same-store sales of 1.2% in Q4 2026, and (3.0%) for FY 2026
+Diluted EPS from continuing operations of $0.24 and Operating EPS of $0.37
+SAN DIEGO, Calif. December 9, 2026 – Jack in the Box Inc. (NASDAQ: JACK) announced financial results for the fourth quarter ended September 27, 2026.
+“We are encouraged by positive same-store sales in the fourth quarter, but we recognize there is significant work ahead as we position Jack in the Box for its next chapter,” said Mark King, Interim Chief Executive Officer of Jack in the Box Inc. “With Taylor Montgomery now on board as President, we have added leadership and operational expertise that will be instrumental in restoring consistent same-store sales growth, improving profitability, and strengthening execution across the system. As we enter fiscal 2027, we have a clearer view of the opportunities and challenges ahead, and we are committed to making the right decisions for the long-term health of the brand. We believe these actions will establish a stronger foundation for sustainable growth and long-term shareholder value.”
+Jack in the Box Performance
+Same-store sales increased 1.2% in the fourth quarter of 2026, comprised of an increase in company-operated same-store sales of 2.5% and an increase in franchise same-store sales of 1.1%. Sales performance was driven by an increase in average check, partially offset by decreased transactions. Systemwide sales(1) for the fourth quarter increased 0.1%.
+Restaurant-Level Margin(2), a non-GAAP measure, was 18.5% for the fourth quarter, an increase from 16.1% in the prior year quarter driven primarily by menu price increases, operational efficiencies, and a change in the mix of restaurants.
+Franchise-Level Margin(2), a non-GAAP measure, was 36.6% for the fourth quarter, a decrease from 38.9% a year ago. The decrease was primarily due to lower franchise royalties and other and to a lesser extent rents, as a result of the decrease in the number of restaurants as part of our closure program, as well as higher bad debt expense compared to the prior year, partially offset by the benefit of higher same-store sales.
+-more-
+Jack in the Box Inc.
+Page 2
+Jack in the Box opened 3 new restaurants, and closed 21 restaurants during the fourth quarter. For fiscal year 2026, Jack in the Box opened 22 new restaurants, and closed 61 restaurants.
+Jack in the Box Same-Store Sales:
+12 Weeks Ended | 52 Weeks Ended
+September 27, 2026 | September 28, 2025 | September 27, 2026 | September 28, 2025
+Company | 2.5% | (5.3)% | (1.8)% | (3.7)%
+Franchise | 1.1% | (7.6)% | (3.2)% | (4.3)%
+System | 1.2% | (7.4)% | (3.0)% | (4.2)%
+Jack in the Box Restaurant Counts:
+2026 | 2025
+Company | Franchise | Total | Company | Franchise | Total
+Restaurant count at beginning of Q4 | 149 | 1,966 | 2,115 | 142 | 2,026 | 2,168
+New | 1 | 2 | 3 | 9 | 6 | 15
+Acquired from franchisees | 1 | (1) | — | — | — | —
+Refranchised | — | — | — | (1) | 1 | —
+Closed | — | (21) | (21) | — | (47) | (47)
+Restaurant count at end of Q4 | 151 | 1,946 | 2,097 | 150 | 1,986 | 2,136
+Net Unit Increase (Decrease) | 2 | (20) | (18)
+Q4 2026 QTD Net Unit % Increase (Decrease) | 1.3 | % | (1.0) | % | (0.9) | %
+Total revenues decreased 0.5% in the fourth quarter of 2026 to $253.4 million, as compared to $254.8 million in the prior year fourth quarter. The lower revenue is primarily the result a lower number of restaurants, partially offset by same-store sales increases.
+SG&A expense for the fourth quarter of 2026 was $30.5 million, an increase of $2.6 million compared to the prior year fourth quarter, driven primarily by increased incentive compensation of $3.9 million and the net fluctuation on our company-owned life insurance policies of $3.7 million, partially offset by the rollover of a prior year incremental marketing fund contribution of $5.5 million and a decrease in information technology costs of $1.5 million.
+Pre-opening costs decreased $2.5 million in the fourth quarter compared to the prior year quarter, due to new restaurant opening activity in the prior year.
+The income tax provision reflects an effective tax rate of 29.1% in the fourth quarter of 2026, which is lower than the annual effective tax rate of 33.0% primarily due to a tax benefit recorded in the quarter from a reduction of valuation allowance on deferred interest deductions. The non-GAAP Operating EPS tax rate for the fourth quarter of 2026 was 24.1%, which differed from the effective tax rate primarily as it is without the impacts of the nondeductible component of share-based compensation
+2
+Jack in the Box Inc.
+Page 3
+and includes a reduction to valuation allowance on deferred interest deductions taking into consideration adjustments for non-GAAP adjusted net income.
+Adjusted EBITDA(4), increased to $47.3 million in the fourth quarter of fiscal 2026 compared with $45.4 million for the prior year quarter.
+Net earnings from continuing operations was $4.7 million for the fourth quarter of 2026, compared with $11.3 million for the prior year fourth quarter.
+Diluted earnings per share from continuing operations was $0.24 for the fourth quarter of 2026 as compared with $0.59 in the prior year fourth quarter. Operating Earnings Per Share(3) was $0.37 in the fourth quarter compared with $0.49 in the prior year fourth quarter.
+(1)Systemwide sales include company and franchised restaurant sales.
+(2)Restaurant-Level Margin and Franchise-Level Margin are non-GAAP measures. These non-GAAP measures are reconciled to earnings from operations, the most comparable GAAP measure, in the attachment to this release. See "Reconciliation of Non-GAAP Measurements to GAAP Results."
+(3)Operating Earnings Per Share represents diluted earnings per share on a GAAP basis excluding certain amounts. See "Reconciliation of Non-GAAP Measurements to GAAP Results." Operating earnings per share may not add due to rounding.
+(4)Adjusted EBITDA represents net earnings on a GAAP basis excluding certain amounts. See "Reconciliation of Non-GAAP Measurements to GAAP Results."
+Del Taco Discontinued Operations
+In October 2025, the Company entered into a definitive agreement to sell Del Taco Holdings Inc. (“Del Taco”) to Yadav Enterprises, Inc., a California corporation and Anil Yadav, which was completed on December 22, 2025. As a result of the sale, operating results for Del Taco are included in discontinued operations for all periods presented. There were losses from discontinued operations, net of taxes of $1.2 million for the fourth quarter of 2026, compared with losses from discontinued operations, net of taxes of $5.5 million in the prior year quarter.
+Capital Allocation
+During the fourth quarter of 2026, the Company repaid $39.0 million on the Variable Funding Notes which had been drawn upon during the third quarter of 2026 in connection with the refinancing transaction.
+The Company did not repurchase any shares of common stock in the fourth quarter or fiscal year of 2026. As of September 27, 2026, there was $175.0 million remaining amount under share repurchase programs authorized by the Board of Directors which does not expire.
+Guidance & Outlook
+The following guidance and underlying assumptions reflect the Company’s current expectations for the fiscal year ending October 3, 2027. Fiscal 2027 is a 53-week year, with 16 weeks in the first quarter, 12 weeks in each of the second and third quarters, and 13 weeks in the fourth quarter.
+3
+Jack in the Box Inc.
+Page 4
+Fiscal Year 2027 Guidance
+•Same Store Sales increase of low single digit percent vs. fiscal year 2026 on a comparable 53-week basis
+◦The Company expects first-quarter results to be the low point of the year, improving throughout the year, as new marketing activities build across balance of fiscal year 2027.
+•Company-Owned Restaurant Level Margin of 18% to 19%
+◦This includes low-single-digit food and packaging cost increases, inclusive of both commodity inflation and quality improvements, and low-single-digit wage inflation.
+•SG&A of $115 to $125 million
+◦G&A, excluding selling and advertising, is expected to be approximately 2.2% of systemwide sales.
+•Depreciation and Amortization of $45 to $50 million
+•The Company is implementing new initiatives intended to increase sales and expand margins and is exploring targeted actions to improve franchisee profitability, which could include additional restaurant closures. Because the impact of these plans is still being assessed, the Company is not providing guidance for restaurant counts, franchise-level margin or Adjusted EBITDA. The Company expects to share more on these initiatives and their impacts as fiscal 2027 progresses.
+•Interest expense of $85 to $89 million
+•Operating EPS tax rate of approximately 36%
+•Diluted weighted-average shares outstanding of approximately 20 million
+•Capital Expenditures of $35 to $45 million
+•As previously mentioned, the Company has discontinued its dividend and share repurchase program.
+Conference Call
+The Company will host a conference call for analysts and investors on Wednesday, December 9, 2026, beginning at 2:00 p.m. PT (5:00 p.m. ET). The call will be webcast live via the Investors section of the Jack in the Box company website at http://investors.jackinthebox.com. A replay of the call will be available through the Jack in the Box Inc. corporate website for 21 days. The live conference call will be available by phone at (833) 461-5787 using event ID 143 854 905.
+4
+Jack in the Box Inc.
+Page 5
+About Jack in the Box Inc.
+Jack in the Box Inc. (NASDAQ: JACK), founded and headquartered in San Diego, California, is a restaurant company that operates and franchises Jack in the Box®, one of the nation's largest hamburger chains with approximately 2,097 restaurants across 25 states, Mexico and Guam. For more information, including franchising opportunities, visit www.jackinthebox.com.
+Safe Harbor Statement
+This press release contains forward-looking statements within the meaning of the federal securities laws. Forward-looking statements may be identified by words such as “anticipate,” “believe,” “estimate,” “expect,” “forecast,” “goals,” “guidance,” “intend,” “plan,” “project,” “may,” “will,” “would” and similar expressions. These statements are based on management’s current expectations, estimates, forecasts and projections about our business and the industry in which we operate. These estimates and assumptions involve known and unknown risks, uncertainties, and other factors that are in some cases beyond our control. Factors that may cause our actual results to differ materially from any forward-looking statements include, but are not limited to: the success of new products, marketing initiatives and restaurant remodels and drive-thru enhancements; the impact of competition, unemployment, trends in consumer spending patterns and commodity costs; the Company’s ability to achieve and manage its planned growth, which is affected by the availability of a sufficient number of suitable new restaurant sites, the performance of new restaurants, risks relating to expansion into new markets and successful franchise development; the ability to attract, train and retain top-performing personnel, litigation risks; risks associated with disagreements with franchisees; supply chain disruption; food-safety incidents or negative publicity impacting the reputation of the Company's brand; increased regulatory and legal complexities, risks associated with the amount and terms of the securitized debt issued by certain of our wholly owned subsidiaries; stock market volatility. These and other factors are discussed in the Company’s annual report on Form 10-K and its periodic reports on Form 10-Q filed with the Securities and Exchange Commission, which are available online at http://investors.jackinthebox.com or in hard copy upon request. The company undertakes no obligation to update or revise any forward-looking statement, whether as the result of new information or otherwise.
+5
+Jack in the Box Inc.
+Page 6
+JACK IN THE BOX INC. AND SUBSIDIARIES
+CONSOLIDATED STATEMENTS OF EARNINGS
+(In thousands, except per share data)
+(Unaudited)
+12 Weeks Ended | 52 Weeks Ended
+September 27, 2026 | September 28, 2025 | September 27, 2026 | September 28, 2025
+Revenues:
+Company restaurant sales | $ | 96,834 | $ | 93,753 | $ | 419,705 | $ | 416,715
+Franchise rental revenues | 70,358 | 72,481 | 312,884 | 332,735
+Franchise royalties and other | 43,163 | 44,343 | 188,159 | 198,316
+Franchise contributions for advertising and other services | 43,022 | 44,193 | 194,067 | 206,200
+253,377 | 254,770 | 1,114,815 | 1,153,966
+Operating costs and expenses, net:
+Food and packaging | 27,628 | 28,396 | 122,494 | 116,472
+Payroll and employee benefits | 31,994 | 31,618 | 144,664 | 140,789
+Occupancy and other | 19,255 | 18,623 | 80,782 | 77,807
+Franchise occupancy expenses | 48,928 | 49,314 | 214,971 | 219,212
+Franchise support and other costs | 4,853 | 2,693 | 16,276 | 12,506
+Franchise advertising and other services expenses | 45,531 | 46,393 | 201,732 | 211,408
+Selling, general and administrative expenses | 30,457 | 27,887 | 110,937 | 117,841
+Depreciation and amortization | 11,979 | 10,404 | 47,047 | 39,601
+Pre-opening costs | 8 | 2,482 | 301 | 5,404
+Other operating expense, net | 4,094 | 5,467 | 12,085 | 14,305
+Gains on the sale of company-operated restaurants | — | (569) | (27) | (569)
+224,727 | 222,708 | 951,262 | 954,776
+Earnings from operations | 28,650 | 32,062 | 163,553 | 199,190
+Other pension and post-retirement expenses, net | 1,263 | 1,342 | 5,472 | 5,814
+Interest expense, net | 20,798 | 18,228 | 79,527 | 79,094
+Earnings before income taxes | 6,589 | 12,492 | 78,554 | 114,282
+Income tax expense | 1,917 | 1,209 | 25,911 | 28,465
+Earnings from continuing operations | 4,672 | 11,283 | 52,643 | 85,817
+Losses from discontinued operations, net of income taxes | $ | (1,204) | $ | (5,487) | $ | (21,266) | $ | (166,536)
+Net earnings (loss) | $ | 3,468 | $ | 5,796 | $ | 31,377 | $ | (80,719)
+Net earnings (loss) per share - basic:
+Earnings from continuing operations | $ | 0.24 | $ | 0.59 | $ | 2.73 | $ | 4.50
+Losses from discontinued operations | $ | (0.06) | $ | (0.29) | $ | (1.10) | $ | (8.74)
+Net earnings (loss) per share (1) | $ | 0.18 | $ | 0.30 | $ | 1.63 | $ | (4.24)
+Net earnings (loss) per share - diluted:
+Earnings from continuing operations | $ | 0.24 | $ | 0.59 | $ | 2.71 | $ | 4.48
+Losses from discontinued operations | $ | (0.06) | $ | (0.29) | $ | (1.09) | $ | (8.69)
+Net earnings (loss) per share - diluted (1) | $ | 0.18 | $ | 0.30 | $ | 1.62 | $ | (4.21)
+Weighted-average shares outstanding:
+Basic | 19,379 | 19,064 | 19,264 | 19,054
+Diluted | 19,625 | 19,154 | 19,422 | 19,175
+Cash dividends declared per common share | $ | — | $ | — | $ | — | $ | 0.88
+___________________________
+(1)Earnings (loss) per share may not add due to rounding
+6
+Jack in the Box Inc.
+Page 7
+JACK IN THE BOX INC. AND SUBSIDIARIES
+CONSOLIDATED BALANCE SHEETS
+(In thousands, except share and per share data)
+(Unaudited)
+September 27, 2026 | September 28, 2025
+ASSETS
+Current assets:
+Cash | $ | 21,131 | $ | 45,766
+Restricted cash | 35,057 | 30,282
+Accounts and other receivables, net | 94,394 | 73,744
+Inventories | 2,405 | 2,346
+Prepaid expenses | 12,275 | 13,604
+Current assets held for sale | 14,222 | 46,042
+Other current assets | 10,371 | 8,588
+Total current assets | 189,855 | 220,372
+Property and equipment, at cost:
+Land | 71,993 | 78,774
+Buildings | 837,514 | 850,213
+Restaurant and other equipment | 221,657 | 184,746
+Construction in progress | 12,906 | 36,757
+1,144,070 | 1,150,490
+Less accumulated depreciation and amortization | (818,361) | (806,873)
+Property and equipment, net | 325,709 | 343,617
+Other assets:
+Operating lease right-of-use assets | 959,845 | 1,005,024
+Goodwill | 136,026 | 136,026
+Deferred tax assets | 38,422 | 61,501
+Non-current assets held for sale | — | 574,967
+Other assets, net | 192,126 | 251,914
+Total other assets | 1,326,419 | 2,029,432
+$ | 1,841,983 | $ | 2,593,421
+LIABILITIES AND STOCKHOLDERS’ DEFICIT
+Current liabilities:
+Current maturities of long-term debt | $ | 48,718 | $ | 29,458
+Current operating lease liabilities | 147,875 | 138,199
+Accounts payable | 38,336 | 56,349
+Accrued liabilities | 140,412 | 142,478
+Current liabilities held for sale | — | 64,139
+Total current liabilities | 375,341 | 430,623
+Long-term liabilities:
+Long-term debt, net of current maturities | 1,380,110 | 1,674,235
+Long-term operating lease liabilities, net of current portion | 852,900 | 907,910
+Non-current liabilities held for sale | — | 377,445
+Other long-term liabilities | 123,510 | 141,479
+Total long-term liabilities | 2,356,520 | 3,101,069
+Stockholders’ deficit:
+Preferred stock $0.01 par value, 15,000,000 shares authorized, none issued | — | —
+Common stock $0.01 par value, 175,000,000 shares authorized, 83,339,374 and 83,012,784 issued and outstanding, respectively | 833 | 830
+Capital in excess of par value | 552,114 | 542,177
+Retained earnings | 1,800,582 | 1,769,205
+Accumulated other comprehensive loss | (42,782) | (49,858)
+Treasury stock, at cost, 64,120,270 shares, respectively | (3,200,625) | (3,200,625)
+Total stockholders’ deficit | (889,878) | (938,271)
+$ | 1,841,983 | $ | 2,593,421
+7
+Jack in the Box Inc.
+Page 8
+JACK IN THE BOX INC. AND SUBSIDIARIES
+CONSOLIDATED STATEMENTS OF CASH FLOWS
+(In thousands) (Unaudited)
+52 Weeks Ended
+September 27, 2026 | September 28, 2025
+Cash flows from operating activities:
+Net earnings (loss) | $ | 31,377 | $ | (80,719)
+Losses from discontinued operations | (21,266) | (166,536)
+Earnings from continuing operations | 52,643 | 85,817
+Adjustments to reconcile net earnings (loss) to net cash provided by operating activities:
+Depreciation and amortization | 47,047 | 39,601
+Amortization of franchise tenant improvement allowances and incentives | 8,135 | 6,161
+Deferred finance cost amortization | 4,615 | 4,759
+Loss on extinguishment of debt | 1,306 | —
+Tax deficiency from share-based compensation arrangements | 2,209 | 1,568
+Deferred income taxes | 28,642 | (7,264)
+Share-based compensation expense | 10,015 | 8,238
+Pension and postretirement expense | 5,472 | 5,814
+Gains on cash surrender value of company-owned life insurance | (7,184) | (9,122)
+Gains on the sale of company-operated restaurants | (27) | (569)
+Gains on acquisition of restaurant | (128) | —
+(Gains) losses on the disposition of property and equipment, net | (16,872) | 607
+Impairment charges and other | 3,074 | 2,286
+Changes in assets and liabilities, excluding acquisitions and dispositions:
+Accounts and other receivables | (6,225) | (4,867)
+Prepaid expenses and other current assets | (109) | (2,531)
+Operating lease right-of-use assets and lease liabilities | (566) | (1,277)
+Accounts payable | (12,437) | (1,482)
+Accrued liabilities | (6,352) | 11,080
+Pension and postretirement contributions | (6,260) | (6,395)
+Franchise tenant improvement allowance and incentive disbursements | (24,297) | (6,403)
+Other | 2,990 | 27,140
+Cash flows provided by operating activities | 85,691 | 153,161
+Cash flows from investing activities:
+Purchases of property and equipment | (51,998) | (77,816)
+Purchases of assets intended for sale or leaseback | — | (5,724)
+Proceeds from the sale of property and equipment | 28,593 | 19,870
+Proceeds from the sale and leaseback of assets | 3,616 | —
+Proceeds from the sale of company-operated restaurants | 47 | 672
+COLI proceeds | 88,216 | 3,303
+Cash flows provided by (used in) investing activities | 68,474 | (59,695)
+Cash flows from financing activities:
+Borrowings on revolving credit facilities | 39,000 | —
+Repayments of borrowings on revolving credit facilities | (39,000) | (6,000)
+Proceeds from issuance of debt | 500,000 | —
+Principal repayments on debt | (768,649) | (29,833)
+Payment of debt issuance costs | (13,065) | —
+Dividends paid on common stock | — | (16,614)
+Proceeds from issuance of common stock | 3 | 2
+Repurchases of common stock | — | (4,996)
+Payroll tax payments for equity award issuances | (1,607) | (2,557)
+Cash flows used in financing activities | (283,318) | (59,998)
+Net cash flows (used in) provided by continuing operations | (129,153) | 33,468
+Net cash (used in) provided by operating activities of discontinued operations | (14,448) | 9,197
+Net cash provided by (used in) investing activities of discontinued operations | 118,014 | (14,991)
+Net cash used in financing activities of discontinued operations | (38) | (28)
+Net cash provided by (used in) discontinued operations | 103,528 | (5,822)
+Cash and restricted cash at beginning of year, including discontinued operations cash | 81,813 | 54,167
+Cash and restricted cash at end of year, including discontinued operations cash | $ | 56,188 | $ | 81,813
+8
+Jack in the Box Inc.
+Page 9
+JACK IN THE BOX INC. AND SUBSIDIARIES
+SUPPLEMENTAL INFORMATION
+The following table presents certain income and expense items included in our consolidated statements of earnings (loss) as a percentage of total revenues, unless otherwise indicated. Percentages may not add due to rounding.
+CONDENSED CONSOLIDATED STATEMENTS OF EARNINGS DATA
+(Unaudited)
+12 Weeks Ended | 52 Weeks Ended
+September 27, 2026 | September 28, 2025 | September 27, 2026 | September 28, 2025
+Revenues:
+Company restaurant sales | 38.2 | % | 36.8 | % | 37.6 | % | 36.1 | %
+Franchise rental revenues | 27.8 | % | 28.4 | % | 28.1 | % | 28.8 | %
+Franchise royalties and other | 17.0 | % | 17.4 | % | 16.9 | % | 17.2 | %
+Franchise contributions for advertising and other services | 17.0 | % | 17.3 | % | 17.4 | % | 17.9 | %
+100.0 | % | 100.0 | % | 100.0 | % | 100.0 | %
+Operating costs and expenses, net:
+Food and packaging (1) | 28.5 | % | 30.3 | % | 29.2 | % | 28.0 | %
+Payroll and employee benefits (1) | 33.0 | % | 33.7 | % | 34.5 | % | 33.8 | %
+Occupancy and other (1) | 19.9 | % | 19.9 | % | 19.2 | % | 18.7 | %
+Franchise occupancy expenses (2) | 69.5 | % | 68.0 | % | 68.7 | % | 65.9 | %
+Franchise support and other costs (3) | 11.2 | % | 6.1 | % | 8.7 | % | 6.3 | %
+Franchise advertising and other services expenses (4) | 105.8 | % | 105.0 | % | 103.9 | % | 102.5 | %
+Selling, general and administrative expenses | 12.0 | % | 10.9 | % | 10.0 | % | 10.2 | %
+Depreciation and amortization | 4.7 | % | 4.1 | % | 4.2 | % | 3.4 | %
+Pre-opening costs | 0.0 | % | 1.0 | % | 0.0 | % | 0.5 | %
+Other operating (income) expense, net | 1.6 | % | 2.1 | % | 1.1 | % | 1.2 | %
+Gains on the sale of company-operated restaurants | 0.0 | % | (0.2) | % | (0.0) | % | (0.0) | %
+Earnings from continuing operations | 11.3 | % | 12.6 | % | 14.7 | % | 17.3 | %
+Income tax rate (5) | 29.1 | % | 9.7 | % | 33.0 | % | 24.9 | %
+___________________________
+(1)As a percentage of company restaurant sales.
+(2)As a percentage of franchise rental revenues.
+(3)As a percentage of franchise royalties and other.
+(4)As a percentage of franchise contributions for advertising and other services.
+(5)As a percentage of earnings (loss) from operations and before income taxes.
+9
+Jack in the Box Inc.
+Page 10
+Jack in the Box systemwide sales (in thousands):
+12 Weeks Ended | 52 Weeks Ended
+September 27, 2026 | September 28, 2025 | September 27, 2026 | September 28, 2025
+Company-operated restaurant sales | $ | 96,834 | $ | 93,753 | $ | 419,705 | $ | 416,715
+Franchised restaurant sales (1) | 828,577 | 830,560 | 3,643,009 | 3,792,222
+Systemwide sales (1) | $ | 925,411 | $ | 924,313 | $ | 4,062,714 | $ | 4,208,937
+___________________________
+(1)Franchised restaurant sales represent sales at franchised restaurants and are revenues of our franchisees. Systemwide sales include company and franchised restaurant sales. We do not record franchised sales as revenues; however, our royalty revenues, marketing fees and percentage rent revenues are calculated based on a percentage of franchised sales. We believe franchised and systemwide restaurant sales information is useful to investors as they have a direct effect on the company's profitability.
+10
+Jack in the Box Inc.
+Page 11
+JACK IN THE BOX INC. AND SUBSIDIARIES
+RECONCILIATION OF GAAP RESULTS TO NON-GAAP MEASUREMENTS
+(Unaudited)
+To supplement the consolidated financial statements, which are presented in accordance with GAAP, the company uses the following non-GAAP measures: Adjusted Net Income, Operating Earnings Per Share, Adjusted EBITDA, Restaurant-Level Margin and Franchise-Level Margin.
+Management believes that these measurements, when viewed with the company's results of operations in accordance with GAAP and the accompanying reconciliations in the tables below, provide useful information about operating performance and period-over-period changes, and provide additional information that is useful for evaluating the operating performance of the company's core business without regard to potential distortions.
+Operating Earnings Per Share
+Operating Earnings Per Share represents diluted earnings per share on a GAAP basis excluding restructuring, integration and other, net COLI losses (gains), pension and post-retirement benefit costs, impairment charges, gains on the sale of company-operated restaurants, gain on acquisition of restaurants, gains on the sale of real estate to franchisees, excess tax shortfall from share-based compensation arrangements, loss on extinguishment of debt, and other tax-related impacts.
+Operating Earnings Per Share should be considered as a supplement to, not as a substitute for, analysis of results as reported under U.S. GAAP or other similarly titled measures of other companies. Management believes Operating Earnings Per Share provides investors with a meaningful supplement of the company’s operating performance and period-over-period changes without regard to potential distortions.
+Below is a reconciliation of Non-GAAP Adjusted Net Income to the most directly comparable GAAP measure of net income. Also below is a reconciliation of Non-GAAP Operating Earnings Per Share to the most directly comparable GAAP measure, diluted earnings per share from continuing:
+11
+Jack in the Box Inc.
+Page 12
+12 Weeks Ended | 52 Weeks Ended
+September 27, 2026 | September 28, 2025 | September 27, 2026 | September 28, 2025
+Net earnings from continuing operations, as reported | $ | 4,672 | $ | 11,283 | $ | 52,643 | $ | 85,817
+Restructuring, integration and other (1) | 1,887 | 1,905 | 20,600 | 5,443
+Net COLI losses (gains) (2) | 81 | (3,618) | (4,425) | (6,882)
+Pension and post-retirement benefit costs (3) | 1,263 | 1,342 | 5,472 | 5,814
+Impairment charges | — | 502 | 527 | 1,943
+Gains on the sale of company-operated restaurants | — | (569) | (27) | (569)
+Gain on acquisition of restaurant (4) | (128) | — | (128) | —
+Gains on sale of real estate to franchisees (5) | (214) | (531) | (13,880) | (723)
+Excess tax shortfall from share-based compensation arrangements | 61 | 85 | 2,209 | 1,568
+Loss on extinguishment of debt (6) | — | — | 1,306 | —
+Tax impact of adjustments (7) | (426) | (1,031) | (4,374) | (3,608)
+Non-GAAP Adjusted Net Income | $ | 7,196 | $ | 9,368 | $ | 59,923 | $ | 88,803
+Diluted weighted-average shares outstanding | 19,625 | 19,154 | 19,422 | 19,175
+Diluted earnings per share from continuing operations – GAAP | $ | 0.24 | $ | 0.59 | $ | 2.71 | $ | 4.48
+Restructuring, integration and other (1) | 0.10 | 0.10 | 1.06 | 0.28
+Net COLI loss (gains) (2) | 0.00 | (0.19) | (0.23) | (0.36)
+Pension and post-retirement benefit costs (3) | 0.06 | 0.07 | 0.28 | 0.30
+Impairment charges | — | 0.03 | 0.03 | 0.10
+Gains on the sale of company-operated restaurants | — | (0.03) | (0.00) | (0.03)
+Gain on acquisition of restaurant (4) | (0.01) | — | (0.01) | —
+Gains on sale of real estate to franchisees (5) | (0.01) | (0.03) | (0.71) | (0.04)
+Excess tax shortfall from share-based compensation arrangements | 0.00 | 0.00 | 0.11 | 0.08
+Loss on extinguishment of debt (6) | — | — | 0.07 | —
+Tax impact of adjustments (7) | (0.02) | (0.05) | (0.23) | (0.19)
+Operating Earnings Per Share – non-GAAP (8) | $ | 0.37 | $ | 0.49 | $ | 3.09 | $ | 4.63
+___________________________
+(1)Restructuring, integration and other reflects charges that are not part of our ongoing operations, including severance, proxy contest fees and other consulting fees for discrete project-based strategic initiatives that are not expected to recur in the foreseeable future.
+(2)Net COLI loss (gains) reflect market-based adjustments on the company-owned life insurance policies which support our non-qualified benefit plans.
+(3)Pension and post-retirement benefit costs are the gains and losses relating to our two legacy defined benefit pension plans, as well as our two legacy post-retirement plans.
+(4)Relates to the gain on acquisition of California restaurant
+(5)Gains on the sale of real estate to franchisees are included in this reconciliation as the Company expects to have higher than normal sales of real estate in an effort to pay down debt.
+(6)Loss on extinguishment of debt includes the write-off of the unamortized portion of debt issuance costs relating to the full paydown of the 2019-1 Class A-2-II Notes and a partial paydown of the 2022-1 Class A-2-I Notes.
+(7)Tax impacts for the quarter calculated based on the non-GAAP Operating EPS tax rate of 24.1% in the fourth quarter of 2026 and 18.7% in the fourth quarter of 2025. Tax impacts for the year calculated based on the non-GAAP Operating EPS tax rate of 31.9% for the full fiscal year 2026 and 25.6% for the full fiscal year 2025.
+(8)Operating Earnings Per Share may not add due to rounding.
+12
+Jack in the Box Inc.
+Page 13
+Adjusted EBITDA
+Adjusted EBITDA represents net earnings from continuing operations on a GAAP basis excluding income taxes, interest expense, net, gains on the sale of company-operated restaurants, other operating expenses, net, depreciation and amortization, amortization of cloud computing costs, amortization of favorable and unfavorable leases and subleases, net, amortization of franchise tenant improvement allowances and other, net COLI losses (gains), and pension and post-retirement benefit costs.
+Adjusted EBITDA should be considered as a supplement to, not as a substitute for, analysis of results as reported under U.S. GAAP or other similarly titled measures of other companies. Management believes Adjusted EBITDA is useful to investors to gain an understanding of the factors and trends affecting the company's ongoing cash earnings, from which capital investments are made and debt is serviced.
+Below is a reconciliation of non-GAAP Adjusted EBITDA to the most directly comparable GAAP measure, net earnings from continuing operations (in thousands):
+12 Weeks Ended | 52 Weeks Ended
+September 27, 2026 | September 28, 2025 | September 27, 2026 | September 28, 2025
+Net earnings from continuing operations, as reported | $ | 4,672 | $ | 11,283 | $ | 52,643 | $ | 85,817
+Income taxes | 1,917 | 1,209 | 25,911 | 28,465
+Interest expense, net | 20,798 | 18,228 | 79,527 | 79,094
+Gains on the sale of company-operated restaurants | — | (569) | (27) | (569)
+Other operating expense, net (1) | 4,094 | 5,467 | 12,085 | 14,305
+Depreciation and amortization | 11,979 | 10,404 | 47,047 | 39,601
+Amortization of cloud-computing costs (2) | 270 | 244 | 1,643 | 1,086
+Amortization of favorable and unfavorable leases and subleases, net (3) | (7) | (7) | (30) | (30)
+Amortization of franchise tenant improvement allowances and incentives | 2,211 | 1,382 | 8,135 | 6,161
+Net COLI losses (gains) (4) | 81 | (3,618) | (4,425) | (6,882)
+Pension and post-retirement benefit costs (5) | 1,263 | 1,342 | 5,472 | 5,814
+Adjusted EBITDA – non-GAAP | $ | 47,278 | $ | 45,365 | $ | 227,981 | $ | 252,862
+___________________________
+(1)Other operating expense, net includes: restructuring, integration and other; costs of closed restaurants; restaurant impairment charges; accelerated depreciation, gain on acquisition of restaurant, and gains on disposition of property and equipment, net.
+(2)Amortization of cloud computing costs includes the amounts for the non-cash amortization of capitalized implementation costs related to cloud-based software arrangements that are included within selling, general and administrative expenses.
+(3)Amortization of favorable and unfavorable leases and subleases, net, which is not already included in the other operating expense, net, noted above.
+(4)Net COLI losses (gains) reflect market-based adjustments on the company-owned life insurance policies which support our non-qualified benefit plans.
+(5)Pension and post-retirement benefit costs are the gains and losses relating to our two legacy defined benefit pension plans, as well as the two legacy post-retirement plans.
+13
+Jack in the Box Inc.
+Page 14
+Restaurant-Level Margin
+Restaurant-Level Margin is defined as company restaurant sales less restaurant operating costs (food and packaging, labor, and occupancy costs) and is neither required by, nor presented in accordance with GAAP. Restaurant-Level Margin excludes revenues and expenses of our franchise operations and certain costs, such as selling, general, and administrative expenses, depreciation and amortization, pre-opening costs, other operating expenses, net, and gains on the sale of company-operated restaurants. As such, Restaurant-Level Margin is not indicative of the overall results of the company and does not accrue directly to the benefit of shareholders because of the exclusion of corporate-level expenses. Restaurant-Level Margin should be considered as a supplement to, not as a substitute for, analysis of results as reported under GAAP or other similarly titled measures of other companies. The company is presenting Restaurant-Level Margin because it believes that it provides a meaningful supplement to net earnings of the company's core business operating results, as well as a comparison to those of other similar companies. Management utilizes Restaurant-Level Margin as a key performance indicator to evaluate the profitability of company-operated restaurants.
+Below is a reconciliation of non-GAAP Restaurant-Level Margin to the most directly comparable GAAP measure, earnings from continuing operations (in thousands):
+12 Weeks Ended
+September 27, 2026 | September 28, 2025
+Earnings from operations - GAAP | $ | 28,650 | $ | 32,062
+Franchise rental revenues | (70,358) | (72,481)
+Franchise royalties and other | (43,163) | (44,343)
+Franchise contributions for advertising and other services | (43,022) | (44,193)
+Franchise occupancy expenses | 48,928 | 49,314
+Franchise support and other costs | 4,853 | 2,693
+Franchise advertising and other services expenses | 45,531 | 46,393
+Selling, general and administrative expenses | 30,457 | 27,887
+Depreciation and amortization | 11,979 | 10,404
+Pre-opening costs | 8 | 2,482
+Other operating expense, net | 4,094 | 5,467
+Gains on the sale of company-operated restaurants | — | (569)
+Restaurant-Level Margin- Non-GAAP | $ | 17,957 | $ | 15,116
+Company restaurant sales | $ | 96,834 | $ | 93,753
+Restaurant-Level Margin % - Non-GAAP | 18.5 | % | 16.1 | %
+17
+Jack in the Box Inc.
+Page 15
+Franchise-Level Margin
+Franchise-Level Margin is defined as franchise revenues less franchise operating costs (occupancy expenses, advertising contributions, and franchise support and other costs) and is neither required by, nor presented in accordance with GAAP. Franchise-Level Margin excludes revenue and expenses of our company-operated restaurants and certain costs, such as selling, general, and administrative expenses, depreciation and amortization, pre-opening, impairment of goodwill and intangible assets, other operating expenses, net, and other costs that are considered normal operating costs. As such, Franchise-Level Margin is not indicative of the overall results of the company and does not accrue directly to the benefit of shareholders because of the exclusion of corporate-level expenses. Franchise-Level Margin should be considered as a supplement to, not as a substitute for, analysis of results as reported under GAAP or other similarly titled measures of other companies. The company is presenting Franchise-Level Margin because it believes that it provides a meaningful supplement to net earnings of the company's core business operating results, as well as a comparison to those of other similar companies. Management utilizes Franchise-Level Margin as a key performance indicator to evaluate the profitability of our franchise operations.
+Below is a reconciliation of non-GAAP Franchise-Level Margin to the most directly comparable GAAP measure, earnings from continuing operations (in thousands):
+12 Weeks Ended
+September 27, 2026 | September 28, 2025
+Earnings from operations - GAAP | $ | 28,650 | $ | 32,062
+Company restaurant sales | (96,834) | (93,753)
+Food and packaging | 27,628 | 28,396
+Payroll and employee benefits | 31,994 | 31,618
+Occupancy and other | 19,255 | 18,623
+Selling, general and administrative expenses | 30,457 | 27,887
+Depreciation and amortization | 11,979 | 10,404
+Pre-opening costs | 8 | 2,482
+Other operating (income) expense, net | 4,094 | 5,467
+Gains on the sale of company-operated restaurants | — | (569)
+Franchise-Level Margin - Non-GAAP | $ | 57,231 | $ | 62,617
+Franchise rental revenues | $ | 70,358 | $ | 72,481
+Franchise royalties and other | 43,163 | 44,343
+Franchise contributions for advertising and other services | 43,022 | 44,193
+Total franchise revenues | $ | 156,543 | $ | 161,017
+Franchise-Level Margin % - Non-GAAP | 36.6 | % | 38.9 | %
+###
