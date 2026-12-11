@@ -1,0 +1,295 @@
+Company: LAKELAND INDUSTRIES INC (CIK 798081)
+Accession: 0001193125-26-493181
+Results released: 2026-12-10
+Press release: https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/lake-ex99_1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/0001193125-26-493181-index.htm
+Saved: 2026-12-12T06:12:17+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 lake-ex99_1.htm EX-99.1
+Exhibit 99.1
+Lakeland Fire + Safety Reports Fiscal Third Quarter 2027 Results
+Q3 FY27 Revenue of $48.4 Million, Up 1.7% YoY and 10.8% YoY Excluding Divestitures
+Combined Fire Products and Fire Services Revenue Increased 5% YoY, Led by 36% YoY Growth in Fire Services; Industrial Revenue Increased 19.0% YoY Excluding Divestitures
+Gross Margin Expanded 468 Basis Points YoY to 34.4%; Net Loss Improved $13.3 Million YoY and Adjusted EBITDA Excluding FX Increased $1.8 Million YOY
+Year-to-Date Operating Cash Flow Improved $19.7 Million YoY to Positive $2.1 Million; Inventory Declined $12.4 Million YoY
+Reiterates FY27 Target of High Single-Digit YoY Revenue Growth Excluding Divestitures
+Management to Host Conference Call Today at 4:30 p.m. Eastern Time
+HUNTSVILLE, AL – December 10, 2026 – Lakeland Industries, Inc. (“Lakeland Fire + Safety” or “Lakeland”) (NASDAQ: LAKE), a leading global manufacturer of protective clothing and apparel for industry, healthcare and first responders, has reported its financial and operational results for its fiscal third quarter ended October 31, 2026.
+Key FY 2027 Third Quarter Financial and Operational Highlights
+Q3 Comparison | 9M Comparison
+($ in millions) | FY Q3'27 | FY Q3’26 | $ Change YoY | % Change YoY | 9M FY2027 | 9M FY2026 | $ Change YoY | % Change YoY
+Net Sales | $ | 48.4 | $ | 47.6 | $ | 0.8 | 1.7 | % | $ | 145.9 | $ | 146.8 | $ | (0.9 | ) | (0.6%)
+Gross Profit | $ | 16.6 | $ | 14.1 | $ | 2.5 | 17.7 | % | $ | 50.1 | $ | 48.6 | $ | 1.5 | 3.0 | %
+Gross Margin | 34.4 | % | 29.7 | % | — | 468 BPS | 34.3 | % | 33.1 | % | — | 121 BPS
+Net loss | $ | (2.7 | ) | $ | (16.0 | ) | $ | 13.3 | 83.1 | % | $ | (7.3 | ) | $ | (19.1 | ) | $ | 11.8 | 62.0 %
+Adjusted EBITDA(1) | $ | 1.2 | $ | (0.7 | ) | $ | 1.8 | — | $ | 2.9 | $ | 4.2 | $ | (1.2 | ) | (29.3%)
+Adjusted EBITDA ex. FX(1) | $ | 2.0 | $ | 0.2 | $ | 1.8 | 811.1 | % | $ | 5.8 | $ | 5.9 | $ | (0.1 | ) | (1.7%)
+Net Sales ex. Divestitures(1) | $ | 48.4 | $ | 43.7 | $ | 4.7 | 10.8 | % | $ | 144.3 | $ | 136.6 | $ | 7.7 | 5.6%
+Q3’27 | Q2’27 | Change QoQ
+Adjusted Gross Margin(1) | 35.3 | % | 37.7 | % | (212) BPS
+(1)Adjusted EBITDA, Adjusted EBITDA excluding FX, Adjusted gross margin, and net sales excluding divested product lines are non-GAAP financial measures. Reconciliations are provided in the tables of this press release.
+Management Commentary
+“We continue to make progress across the business,” said Jim Jenkins, President and Chief Executive Officer. “Our third-quarter results demonstrate meaningful year-over-year improvement in revenue, gross margin and profitability, and we are beginning to realize the benefits of the strategic and operational changes we have made over the past year.
+“Our Industrial business led our growth in the third quarter, with revenue up approximately 19% year over year, excluding divestitures. The changes we have made within our commercial organization are beginning to deliver results, while our geographic and product diversification continues to create opportunities across both Disposables and Chemical.
+“Fire remains central to our long-term growth strategy. Our expanding portfolio of certified head-to-toe protection is winning competitive tenders globally, and we believe we have a meaningful opportunity to deepen existing customer relationships through greater cross-selling. While certain Fire shipments shifted into the fourth quarter, our new non-PFAS structural turnout gear is in production, fourth-quarter U.S. Fire orders are trending ahead of our expectations, and our U.S. and Mexico turnout gear manufacturing facilities are running overtime through the holidays.
+“Fire Services continues to be an important growth engine, delivering approximately 36% year-over-year revenue growth in the quarter. The introduction of Watchmen PPE Services brings our service network together under a single brand and creates a scalable platform for continued expansion through organic growth and selective acquisitions.
+“While we still have work to do, we believe we are building a stronger, more efficient and more profitable Lakeland, with a foundation for sustainable growth and improved cash generation,” Jenkins concluded.
+Fiscal 2027 Third Quarter and Subsequent Operational Highlights
+•
+Secured competitive Fire tenders across the United Kingdom, Latin America and Asia-Pacific.
+•
+Expanded Fire Services through the opening of Colorado PPE, the introduction of California’s first CO₂ turnout gear cleaning system and the subsequent launch of Watchmen PPE Services®.
+•
+Expanded certified Fire products and manufacturing capabilities, including UL certification of the Veridian Wildland Glove to NFPA 1950.
+Fiscal 2027 Third Quarter Financial Highlights
+•
+Net sales increased 1.7% YoY to $48.4 million, or 10.8% YoY excluding divested product lines(1). Combined Fire revenue increased 4.7% YoY and 1.5% sequentially to $26.5 million, including 35.6% YoY growth in Fire Services.
+•
+Industrial revenue increased 19.0% YoY excluding divestitures(1) to $21.9 million, driven by approximately 22% YoY growth in both Disposables and Chemical. Reported Industrial revenue declined 1.8% YoY.
+•
+Gross profit increased 17.7% YoY to $16.6 million, with gross margin expanding 468 basis points YoY to 34.4%. Operating expenses decreased 5.6% YoY to $19.0 million.
+•
+Adjusted EBITDA(1) improved to $1.2 million from negative $0.7 million in the prior-year quarter, while Adjusted EBITDA excluding FX(1) increased to $2.0 million from $0.2 million. Sequentially, these measures declined from $1.4 million and $2.7 million, respectively. Second-quarter results included approximately $2.1 million of tariff refunds that did not recur in the third quarter. Net loss narrowed to $2.7 million from $16.0 million in the prior-year quarter.
+•
+Year-to-date operating cash flow improved by $19.7 million YoY to positive $2.1 million. Inventory declined $12.4 million YoY, or $7.4 million excluding inventory sold with divested product lines. Revolving credit facility borrowings were $24.9 million, with $15.1 million of additional available credit. The Company remained in compliance with its debt covenants.
+(1) Net sales and industrial revenue excluding divested product lines, adjusted gross margin, Adjusted EBITDA, and Adjusted EBITDA excluding FX are non-GAAP financial measures. Reconciliations are provided in the tables of this press release.
+“Our third-quarter results reflect meaningful progress in improving the financial performance of the business,” said J. Calven Swinea, Chief Financial Officer. “Gross margin expanded 468 basis points year over year, Adjusted EBITDA improved significantly compared with the prior-year quarter, and Adjusted EBITDA excluding FX increased by approximately $1.8 million year over year.
+“We are also seeing the benefits of greater operating discipline. Operating expenses declined both sequentially and year over year, and we expect to complete our remaining restructuring actions by fiscal year-end, positioning us to realize increasing benefits over the coming quarters. While tariffs, foreign currency fluctuations and certain operating costs continue to present challenges, we believe the actions underway provide further opportunities to improve profitability.
+“Through the first nine months, operating cash flow improved by nearly $20 million year over year. We continued to reduce inventory year over year and reduced debt during the third quarter while meeting approximately $2 million of acquisition-related obligations and funding approximately $1 million of working capital for our Vietnam operations.
+“As we enter the final quarter and look toward fiscal 2028, we believe the combination of revenue growth, anticipated restructuring benefits, operating efficiencies and greater working capital discipline provides a stronger foundation for improved profitability and sustainable cash generation,” Swinea concluded.
+Fiscal 2027 Outlook
+The Company reiterates its target of high single-digit year-over-year revenue growth for fiscal 2027 as well as over the longer term, excluding divested product lines.
+With third-quarter revenue growth of 10.8% and year-to-date revenue growth of 5.6%, both on a year-over-year basis and excluding divestitures, the Company enters the fourth quarter with commercial momentum, supported by the continued expansion of Fire Services, anticipated shipments of Fire Products, and opportunities across its Industrial portfolio.
+The Company remains focused on profitable growth, working capital efficiency and disciplined expense management as it completes fiscal 2027 and positions itself for further improvement in fiscal 2028.
+Fiscal Third Quarter 2027 Results Conference Call
+Lakeland President, Chief Executive Officer and Executive Chairman Jim Jenkins and Chief Financial Officer Calven Swinea will host the conference call, followed by a question-and-answer period. The conference call will be accompanied by a presentation, which can be viewed during the webcast or accessed via the investor relations section of the Company’s website here.
+To access the call, please use the following information:
+Date: | Thursday, December 10, 2026
+Time: | 4:30 p.m. Eastern Time (1:30 p.m. Pacific Time)
+Dial-in: | 1-877-407-9208
+International Dial-in: | 1-201-493-6784
+Conference Code: | 13763584
+Webcast: | https://viavid.webcasts.com/starthere.jsp?ei=1781153&tp_key=c9e3540091
+A telephone replay will be available commencing approximately three hours after the call and will remain available through March 10, 2027, by dialing 1-844-512-2921 from the U.S. or Canada, or 1-412-317-6671 from international locations, and entering replay pin number: 13763584. The replay can also be viewed through the webcast link above and the presentation utilized during the call will be available via the investor relations section of the Company’s website here.
+Non-GAAP Financial Measures
+To supplement its consolidated financial statements, which are prepared and presented in accordance with Generally Accepted Accounting Principles (GAAP), the Company uses the following non-GAAP financial measures in this press release: Adjusted EBITDA, Adjusted EBITDA margin, Adjusted EBITDA excluding FX, Adjusted EBITDA excluding FX margin, adjusted gross margin, and net sales and industrial revenue excluding divested product lines. The presentation of this financial information is not intended to be considered in isolation or as a substitute for, or superior to, the financial information prepared and presented in accordance with GAAP. The Company uses these non-GAAP financial measures for financial and operational decision-making and as a means to evaluate period-to-period comparisons. The Company believes that these measures provide useful information about operating results, enhance the overall understanding of past financial performance and future prospects, and allow for greater transparency with respect to key metrics used by management in its financial and operational decision-making.
+For more information on the non-GAAP financial measures, please see the Reconciliation of GAAP to non-GAAP Financial Measures tables in this press release. These accompanying tables include details on the GAAP financial measures that are most directly comparable to non-GAAP financial measures and the related reconciliations between these financial measures.
+LAKELAND INDUSTRIES, INC. AND SUBSIDIARIES
+Operating Results ($000) (Unaudited)
+Reconciliation of GAAP Results to Non-GAAP Results
+Three Months Ended | Nine Months Ended
+October 31, | October 31,
+2026 | 2025 | 2026 | 2025
+Net loss to EBITDA
+Net loss | $ | (2,695 | ) | $ | (15,955 | ) | $ | (7,255 | ) | $ | (19,102 | )
+Interest expense | 520 | 502 | 1,659 | 1,530
+Income tax (benefit) expense | (887 | ) | 13,669 | 1,664 | 7,256
+Depreciation and amortization | 1,391 | 1,210 | 4,081 | 3,615
+EBITDA | $ | (1,671 | ) | $ | (574 | ) | $ | 149 | $ | (6,701 | )
+EBITDA to Adjusted EBITDA (excluding non-cash expenses)
+EBITDA | $ | (1,671 | ) | $ | (574 | ) | $ | 149 | $ | (6,701 | )
+Equity compensation (1) | 757 | 1,282 | 2,159 | 3,022
+Other expense (income) (2) | 729 | 162 | 543 | 18
+Acquisition expenses (3) | 228 | 1,371 | 1,043 | 2,842
+Severance, restructuring and transformation costs (4) | 460 | 334 | 2,005 | 1,359
+New Monterrey, Mexico facility start-up costs (5) | 53 | 526 | 754 | 1,651
+Litigation (6) | 220 | (223 | ) | 478 | 148
+ERP project (7) | 167 | 462 | 459 | 1406
+Start-up costs for new locations (8) | 225 | — | 575 | —
+Amortization of step-up in inventory basis (9) | — | 325 | — | 1,179
+Settlement of lease liability, net (10) | — | — | (1,925 | ) | —
+Impairment - Monterrey Lease (11) | — | — | — | 3,577
+Impairment - Goodwill (12) | — | — | 3,176 | —
+Gain on sale of certain assets (13) | — | — | (6,467 | ) | —
+Gain on sale-leaseback transaction (14) | — | (4,333 | ) | — | (4,333 | )
+Adjusted EBITDA | $ | 1,167 | $ | (668 | ) | $ | 2,948 | $ | 4,168
+Adjusted EBITDA Margin
+Adjusted EBITDA | $ | 1,167 | $ | (668 | ) | $ | 2,948 | $ | 4,168
+Divided by net sales | 48,375 | 47,586 | 145,930 | 146,828
+Adjusted EBITDA Margin | 2.4 | % | -1.4 | % | 2.0 | % | 2.8 | %
+Adjusted EBITDA to Adjusted EBITDA excluding FX
+Adjusted EBITDA | $ | 1,167 | $ | (668 | ) | $ | 2,948 | $ | 4,168
+Currency Fluctuation | 801 | 884 | 2,826 | 1,705
+Adjusted EBITDA excluding FX | $ | 1,968 | $ | 216 | $ | 5,773 | $ | 5,873
+Adjusted EBITDA Margin to Adjusted EBITDA excluding FX Margin
+Adjusted EBITDA excluding FX | $ | 1,968 | $ | 216 | $ | 5,773 | $ | 5,873
+Divided by net sales | 48,375 | 47,586 | 145,930 | 146,828
+Adjusted EBITDA excluding FX Margin | 4.1 | % | 0.5 | % | 4.0 | % | 4.0 | %
+Three Months Ended | Three Months Ended
+October 31, | July 31,
+2026 | 2025 | 2026
+Gross profit to adjusted gross profit
+Gross profit | $ | 16,629 | $ | 14,132 | $ | 18,543
+Depreciation and amortization | 445 | 352 | 371
+Amortization of step-up in inventory basis | — | 325 | —
+ERP project | — | 73 | —
+Adjusted Gross Profit | $ | 17,074 | $ | 14,882 | $ | 18,914
+Adjusted gross margin
+Adjusted gross profit | $ | 17,074 | $ | 14,882 | $ | 18,914
+Divided by net sales | 48,375 | 47,586 | 50,139
+Adjusted Gross Margin | 35.3 | % | 31.3 | % | 37.7 | %
+Additional information regarding the adjustments is provided below.
+(1) Adjustments for Equity Compensation, which consist of non-cash expenses for equity awards granted and recognized over their respective service periods.
+(2) Adjustments for Other Expense (Income), which consist primarily of interest income, gains/(losses) from dispositions of fixed assets and a loss related to a social engineering fraud incident.
+(3) Adjustments for acquisition-related expenses included advisory fees, due diligence expenses, accounting fees and legal fees related to the Company's acquisitions.
+(4) Adjustments for accrued employee severance, restructuring costs and transformation related costs which include expenses associated with strategic transformation initiatives and certification activities.
+(5) Adjustments for costs for our Mexican operations consist of external services and legal fees associated with a property-related dispute with the landlord of our manufacturing site in Monterrey, Mexico.
+(6) Adjustments for PFAS and shareholder litigation.
+(7) Adjustments for the implementation of new ERP consisting of external services and employee-related expenses.
+(8) Adjustments for start-up costs associated with new Independent Service Provider service locations.
+(9) Adjustments for amortization of the step-up in basis for inventory acquired related to the Company's acquisitions.
+(10) The Company recorded a gain on settlement of lease liability in connection with the lease for its Monterrey, Mexico manufacturing site during the second quarter of fiscal 2027.
+(11) The Company recorded an impairment in the prior-year period primarily related to the right-of-use asset for the Monterrey, Mexico facility.
+(12) The Company recorded an impairment of the remaining goodwill of the LHD reporting unit in Q2 FY27.
+(13) The Company recorded a gain related to the sale of certain assets related to the HPFR and HiViz product lines in March 2026.
+(14) The Company recorded a gain on sale-leaseback for the sale of the Decatur, Alabama warehouse facility.
+Net Sales to Net Sales Excluding Divested Product Lines
+($ in millions) | Q3’27 | Q3’26 | % Change YoY
+Net Sales | $ | 48.4 | $ | 47.6 | 1.7 | %
+Less: Divested Lines (1) | — | (3.9 | )
+Net Sales ex. Divestitures | $ | 48.4 | $ | 43.7 | 10.7 | %
+9M’27 | 9M’26 | % Change YoY
+Net Sales | $ | 145.9 | $ | 146.8 | (0.6%)
+Less: Divested Lines (1) | (1.6 | ) | (10.2 | )
+Net Sales ex. Divestitures | $ | 144.3 | $ | 136.6 | 5.6 | %
+Industrial Revenue to Industrial Revenue ex. Divestitures
+($ in millions) | Q3’27 | Q3’26 | % Change YoY
+Net Sales | $ | 21.9 | $ | 22.3 | (1.8%)
+Less: Divested Lines (1) | — | (3.9 | ) | —
+Net Sales ex. Divestitures | $ | 21.9 | $ | 18.4 | 19.0 | %
+(1)High Performance FR and High Visibility product lines, divested in March 2026. Nine-month fiscal 2027 amounts include sales of these lines before the March 27, 2026 sale.
+About Lakeland Fire + Safety
+Lakeland Fire + Safety manufactures and sells a comprehensive line of fire products and industrial protective clothing and accessories for the industrial and first responder markets. In addition, we provide decontamination, repair and rental services that complement our fire services portfolio. Our products are sold globally by our in-house sales teams, our customer service group, and authorized independent sales representatives to a strategic global network of selective fire and industrial distributors and wholesale partners. Our authorized distributors supply end users across various industries, including integrated oil, chemical/petrochemical, automobile, transportation, steel, glass, construction, smelting, cleanroom, janitorial, pharmaceutical, and high-tech electronics manufacturers, as well as scientific, medical laboratories, and the utilities industry. Our authorized distributors also supply governmental agencies and departments. Internationally, we sell to a mix of end-users directly and to industrial distributors, depending on the particular country and market. In addition to the United States, sales are made into more than 50 foreign countries, the majority of which were into China, the European Economic Community ("EEC"), Canada, Chile, Argentina, Commonwealth of Independent States (“CIS”) Region, Colombia, Mexico, Ecuador, India, Uruguay, Middle East, Southeast Asia, Australia, Hong Kong and New Zealand.
+For more information about Lakeland, please visit the Company's website at www.lakeland.com.
+"Safe Harbor" Statement under the Private Securities Litigation Reform Act of 1995
+This press release contains estimates, predictions, opinions, goals and other "forward-looking statements" as that phrase is defined in the Private Securities Litigation Reform Act of 1995. Such statements include, without limitation, references to the Company's predictions or expectations of future business or financial performance as well as its goals and objectives for future operations, financial and business trends, business prospects, and management's expectations for earnings, revenues, expenses, inventory levels, capital levels, liquidity levels, or other future financial or business performance, strategies or expectations, including without limitation our revenue growth target for fiscal 2027 and beliefs about growth, profitability and cash generation improvement. All statements, other than statements of historical facts, which address Lakeland's expectations of sources or uses for capital, or which express the Company's expectation for the future with respect to financial performance or operating strategies, can be identified as forward-looking statements. Forward-looking statements involve risks, uncertainties and assumptions as described from time to time in press releases and Forms 8-K, registration statements, quarterly and annual reports and other reports and filings filed with the Securities and Exchange Commission or made by management. As a result, there can be no assurance that Lakeland's future results will not be materially different from those described herein as "believed," "projected," "planned," "intended," "anticipated," "can," "estimated" or "expected," or other words which reflect the current view of the Company with respect to future events. We caution readers that these forward-looking statements speak only as of the date hereof. The Company hereby expressly disclaims any obligation or undertaking to release publicly any updates or revisions to any such statements to reflect any change in the Company's expectations or any change in events, conditions or circumstances on which such statement is based, except as may be required by law.
+Investor Relations
+Chris Tyson
+Executive Vice President
+MZ Group - MZ North America
+949-491-8235
+LAKE@mzgroup.us
+www.mzgroup.us
+Lakeland Industries, Inc. and Subsidiaries
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(UNAUDITED)
+($000’s except for share and per share information)
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+Net sales | $ | 48,375 | $ | 47,586 | $ | 145,930 | $ | 146,828
+Cost of goods sold | 31,746 | 33,454 | 95,873 | 98,234
+Gross profit | 16,629 | 14,132 | 50,057 | 48,594
+Operating expenses | 18,962 | 20,087 | 58,662 | 59,648
+Settlement of lease liability, net | — | — | (1,925 | ) | —
+Goodwill impairment | — | — | 3,176 | —
+Gain on sale of certain assets | — | — | (6,467 | ) | —
+Gain on sale-leaseback transaction | — | (4,333 | ) | — | (4,333 | )
+Lease impairment | — | — | — | 3,577
+Operating loss | (2,333 | ) | (1,622 | ) | (3,389 | ) | (10,298 | )
+Other (expense) income, net | (729 | ) | (162 | ) | (543 | ) | (18 | )
+Interest expense | (520 | ) | (502 | ) | (1,659 | ) | (1,530 | )
+Loss before taxes | (3,582 | ) | (2,286 | ) | (5,591 | ) | (11,846 | )
+Income tax (benefit) expense | (887 | ) | 13,669 | 1,664 | 7,256
+Net loss | $ | (2,695 | ) | $ | (15,955 | ) | $ | (7,255 | ) | $ | (19,102 | )
+Net loss per common share:
+Basic | $ | (0.27 | ) | $ | (1.64 | ) | $ | (0.73 | ) | $ | (2.00 | )
+Diluted | $ | (0.27 | ) | $ | (1.64 | ) | $ | (0.73 | ) | $ | (2.00 | )
+Weighted average common shares outstanding:
+Basic | 10,032,683 | 9,752,582 | 9,882,705 | 9,566,513
+Diluted | 10,032,683 | 9,752,582 | 9,882,705 | 9,566,513
+Lakeland Industries, Inc. and Subsidiaries
+CONSOLIDATED BALANCE SHEETS
+(UNAUDITED)
+(000’s except for share information)
+October 31, | January 31,
+ASSETS | 2026 | 2026
+Current assets
+Cash and cash equivalents | $ | 13,598 | $ | 12,515
+Accounts receivable, net of allowance for credit losses of $921 and $1,064 at October 31, 2026 and January 31, 2026, respectively | 31,435 | 32,043
+Inventories, net | 75,532 | 82,542
+Prepaid VAT and other taxes | 3,724 | 2,429
+Other current assets | 6,155 | 4,657
+Total current assets | 130,444 | 134,186
+Property and equipment, net | 11,183 | 11,640
+Operating leases right-of-use assets | 9,892 | 11,248
+Deferred tax assets | 1,701 | 1,149
+Goodwill | 11,938 | 15,287
+Intangible assets, net | 29,274 | 31,724
+Other assets | 5,085 | 4,699
+Total assets | $ | 199,517 | $ | 209,933
+LIABILITIES AND STOCKHOLDERS’ EQUITY
+Current liabilities
+Accounts payable | $ | 21,500 | $ | 15,565
+Deferred revenue | 1,754 | —
+Accrued compensation and benefits | 5,541 | 4,984
+Other accrued expenses | 6,340 | 8,964
+Income tax payable | 1,889 | 1,802
+Current portion of long-term debt | 1,439 | 1,891
+Current portion of operating lease liabilities | 3,674 | 4,756
+Total current liabilities | 42,137 | 37,962
+Deferred income taxes | 1,883 | 2,198
+Long-term debt | 25,963 | 30,382
+Long-term portion of operating lease liabilities | 6,420 | 10,264
+Total liabilities | 76,403 | 80,806
+Commitments and contingencies
+Stockholders’ equity
+Preferred stock, $0.01 par; authorized 1,500,000 shares (none issued) | — | —
+Common stock, $0.01 par; authorized 20,000,000 shares; issued 11,290,207 and 11,164,336; outstanding 9,931,999 and 9,806,128 at October 31, 2026 and January 31, 2026, respectively | 112 | 112
+Treasury stock, at cost; 1,358,208 shares at October 31, 2026 and January 31, 2026, respectively | (19,979 | ) | (19,979 | )
+Additional paid-in capital | 131,476 | 129,391
+Retained earnings | 16,602 | 23,857
+Accumulated other comprehensive loss | (5,097 | ) | (4,254 | )
+Total stockholders' equity | 123,114 | 129,127
+Total liabilities and stockholders' equity | $ | 199,517 | $ | 209,933
+Lakeland Industries, Inc. and Subsidiaries
+CONSOLIDATED STATEMENTS OF CASH FLOWS
+(UNAUDITED)
+($000’s)
+Nine Months Ended October 31,
+2026 | 2025
+Cash flows from operating activities:
+Net loss | $ | (7,255 | ) | $ | (19,102 | )
+Adjustments to reconcile net loss to net cash provided by (used in) operating activities
+Deferred income taxes | (862 | ) | 2,280
+Depreciation and amortization | 4,081 | 3,615
+Settlement of lease liability, net | (1,925 | ) | —
+Stock based and restricted stock compensation | 2,159 | 3,022
+(Gain) loss on disposal of property and equipment | (15 | ) | 23
+Gain on sale of certain assets | (6,467 | ) | —
+Goodwill impairment | 3,176 | —
+Lease impairments | — | 3,577
+Gain on sale-leaseback transaction | (4,333 | )
+Amortization of step-up in inventory basis | — | 1,179
+Change in operating assets and liabilities, net of effect of business acquisitions
+Accounts receivable, net | 44 | (1,178 | )
+Inventories | 5,754 | (4,169 | )
+Prepaid VAT and other taxes | (1,295 | ) | (497 | )
+Other assets | (682 | ) | (2,058 | )
+Accounts payable | 6,176 | (1,878 | )
+Deferred revenue | 1,754 | —
+Accrued expenses and other liabilities | (885 | ) | 1,993
+Operating lease liabilities | (1,634 | ) | (64 | )
+Net cash provided by (used in) operating activities | 2,124 | (17,590 | )
+Cash flows from investing activities:
+Purchases of property and equipment | (1,834 | ) | (784 | )
+Proceeds from sale of certain assets | 5,066 | —
+Acquisitions, net of cash acquired | — | (6,165 | )
+Proceeds from sale of fixed assets | — | 5,652
+Net cash provided by (used in) investing activities: | 3,232 | (1,297 | )
+Cash flows from financing activities:
+Term loan borrowings | 1,004 | 2,086
+Payments on debt facilities | (50,520 | ) | (18,835 | )
+Credit line borrowings | 44,930 | 36,364
+Proceeds from employee stock purchase plan | 215 | —
+Shares returned to pay employee taxes under restricted stock program | (291 | ) | (858 | )
+Dividends paid | — | (362 | )
+Net cash (used in) provided by financing activities | (4,662 | ) | 18,395
+Effect of exchange rate changes on cash and cash equivalents | 389 | 210
+Net increase (decrease) in cash and cash equivalents | 1,083 | (282 | )
+Cash and cash equivalents at beginning of period | 12,515 | 17,476
+Cash and cash equivalents at end of period | $ | 13,598 | $ | 17,194
+Supplemental disclosure of cash flow information:
+Cash paid for interest | $ | 1,658 | $ | 1,525
+Cash paid for taxes | $ | 3,006 | $ | 2,550
+Stock issued for acquisition | $ | — | $ | 3,295

@@ -3949,5 +3949,112 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/feimex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/0001185185-26-005898-index.htm",
     "saved_at": "2026-12-11T06:12:18+08:00"
+  },
+  {
+    "cik": "909832",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "accession": "0000909832-26-000181",
+    "release_date": "2026-12-10",
+    "period_end": "2026-11-22",
+    "period_label": "quarter ended 22 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 75767,
+        "unit": "USD millions",
+        "quote": "Total revenue | 75,767"
+      },
+      "operating_income": {
+        "value": 2920,
+        "unit": "USD millions",
+        "quote": "Operating income | 2,920"
+      },
+      "net_income": {
+        "value": 2514,
+        "unit": "USD millions",
+        "quote": "NET INCOME | $ | 2,514"
+      },
+      "diluted_eps": {
+        "value": 5.66,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 5.66"
+      }
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/909832-0000909832-26-000181.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/0000909832-26-000181-index.htm",
+    "saved_at": "2026-12-12T06:12:17+08:00"
+  },
+  {
+    "cik": "798081",
+    "company": "LAKELAND INDUSTRIES INC",
+    "accession": "0001193125-26-493181",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 48.375,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 48,375"
+      },
+      "operating_income": {
+        "value": -2.333,
+        "unit": "USD millions",
+        "quote": "Operating loss | (2,333"
+      },
+      "net_income": {
+        "value": -2.695,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (2,695"
+      },
+      "diluted_eps": {
+        "value": -0.27,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.27"
+      }
+    },
+    "guidance": {
+      "text": "Lakeland reiterates its target of high single-digit revenue growth for fiscal 2027, excluding divested product lines.",
+      "quote": "The Company reiterates its target of high single-digit year-over-year revenue growth for fiscal 2027 as well as over the longer term, excluding divested product lines."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says third-quarter results show meaningful year-on-year improvement in revenue, gross margin and profitability.",
+        "quote": "Our third-quarter results demonstrate meaningful year-over-year improvement in revenue, gross margin and profitability"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says Industrial revenue grew about 19% year on year, excluding divestitures.",
+        "quote": "Our Industrial business led our growth in the third quarter, with revenue up approximately 19% year over year, excluding divestitures."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CFO says gross margin expanded by 468 basis points year on year.",
+        "quote": "Gross margin expanded 468 basis points year over year"
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The CFO says operating expenses fell both from the previous quarter and year on year, while tariffs, currency and some costs remain challenges.",
+        "quote": "Operating expenses declined both sequentially and year over year"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO describe meaningful progress and a stronger business, while noting tariffs, currency and some costs as challenges."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/798081-0001193125-26-493181.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/lake-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/0001193125-26-493181-index.htm",
+    "saved_at": "2026-12-12T06:12:17+08:00"
   }
 ]
