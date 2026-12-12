@@ -4056,5 +4056,119 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/lake-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/0001193125-26-493181-index.htm",
     "saved_at": "2026-12-12T06:12:17+08:00"
+  },
+  {
+    "cik": "1490349",
+    "company": "PhenixFIN Corp",
+    "accession": "0001213900-26-128649",
+    "release_date": "2026-12-11",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 6.0,
+        "unit": "USD millions",
+        "quote": "Fourth quarter total investment income of $6.0 million"
+      },
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the portfolio performed well in fiscal 2026, with NAV per share growing to $86.04.",
+        "quote": "In fiscal year 2026, the portfolio performed well, with continued growth in NAV per share to $86.04."
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO credits platform companies, strong credit performance and accretive share repurchases.",
+        "quote": "Performance was supported by solid contributions from our platform companies, strong credit performance, and accretive share repurchases."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says NAV per share has returned about 68% since internalisation in 2021, about 10% a year, including dividends.",
+        "quote": "Since internalization on January 1, 2021, we have generated a total NAV per share return of approximately 68%, or roughly 10% compounded annually, inclusive of dividends."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the portfolio performed well and credits strong credit performance, with no headwind named."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1490349-0001213900-26-128649.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/ea031500701ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/0001213900-26-128649-index.htm",
+    "saved_at": "2026-12-13T06:12:23+08:00"
+  },
+  {
+    "cik": "15847",
+    "company": "BUTLER NATIONAL CORP",
+    "accession": "0000015847-26-000056",
+    "release_date": "2026-12-11",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 34.317,
+        "unit": "USD millions",
+        "quote": "Revenue | $ 34,317"
+      },
+      "operating_income": {
+        "value": 12.999,
+        "unit": "USD millions",
+        "quote": "Operating Income | $ 12,999"
+      },
+      "net_income": {
+        "value": 9.357,
+        "unit": "USD millions",
+        "quote": "Net Income | $ 9,357"
+      },
+      "diluted_eps": {
+        "value": 0.15,
+        "unit": "USD per share",
+        "quote": "Diluted Earnings Per Share | $ 0.15"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The interim CEO and CFO says revenue rose 48% and operating income 84% in the second quarter.",
+        "quote": "Butler National delivered strong second-quarter financial results, with revenue increasing 48% and operating income increasing 84%"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "He says the consolidated operating margin was about 38%, against 30% a year earlier.",
+        "quote": "resulting in a consolidated operating margin of approximately 38%, compared to 30% in the prior-year quarter."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "He warns that the timing and size of modification programmes can make revenue and profit vary from quarter to quarter.",
+        "quote": "the timing, size and scope of individual aircraft modification programs, as well as the mix of products and services delivered, can result in meaningful variability in revenue and operating profitability from quarter to quarter."
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "He says the company will focus on execution, working capital, cost control and financial flexibility.",
+        "quote": "Looking ahead, we remain focused on operational execution, managing working capital, controlling costs and maintaining the financial flexibility necessary to support our businesses and pursue attractive investment opportunities."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management calls the quarter strong but asks readers to view it in the context of variability between quarters."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/15847-0000015847-26-000056.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/a103126pressrelease-filing.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/0000015847-26-000056-index.htm",
+    "saved_at": "2026-12-13T06:12:23+08:00"
   }
 ]
