@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-13T17:16:13+08:00",
+  "fetched_at": "2026-12-14T17:29:00+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-12",
-    "end": "2026-12-13",
+    "start": "2026-12-13",
+    "end": "2026-12-14",
     "first_run": false,
     "note": null
   },
@@ -14,51 +14,51 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-12&enddt=2026-12-13",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-13&enddt=2026-12-14",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 225 ms"
+      "detail": "HTTP 200, 1 KB in 141 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 187 ms"
+      "detail": "HTTP 200, 148 KB in 125 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 125 ms"
+      "detail": "HTTP 200, 156 KB in 20 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 47 ms"
+      "detail": "HTTP 200, 153 KB in 21 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 102 ms"
+      "detail": "HTTP 200, 3,175 KB in 34 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 124 ms"
+      "detail": "HTTP 200, 4,447 KB in 40 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 94 ms"
+      "detail": "HTTP 200, 2,745 KB in 42 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 201 ms"
+      "detail": "HTTP 200, 354 KB in 107 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -70,25 +70,25 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 176 ms"
+      "detail": "HTTP 200, 2,531 KB in 60 ms"
     },
     {
       "name": "STAR GROUP, L.P. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
       "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 409 ms"
+      "detail": "HTTP 200, 2,623 KB in 223 ms"
     },
     {
       "name": "FREQUENCY ELECTRONICS INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000039020.json",
       "ok": true,
-      "detail": "HTTP 200, 2,513 KB in 214 ms"
+      "detail": "HTTP 200, 2,513 KB in 206 ms"
     },
     {
       "name": "COSTCO WHOLESALE CORP /NEW company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
       "ok": true,
-      "detail": "HTTP 200, 3,613 KB in 98 ms"
+      "detail": "HTTP 200, 3,613 KB in 34 ms"
     }
   ],
   "files": [
