@@ -4170,5 +4170,126 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/a103126pressrelease-filing.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/0000015847-26-000056-index.htm",
     "saved_at": "2026-12-13T06:12:23+08:00"
+  },
+  {
+    "cik": "811830",
+    "company": "Santander Holdings USA, Inc.",
+    "accession": "0000811830-26-000061",
+    "release_date": "2026-12-14",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 2589,
+        "unit": "USD millions",
+        "quote": "Net revenue 2,589 2,327 2,299 2,353 2,393"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 245,
+        "unit": "USD millions",
+        "quote": "Net income / (loss) 245 585 414 325 456"
+      },
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Net interest income and net interest margin were strong, driven by loan growth and the Webster acquisition.",
+        "quote": "Strong NII and NIM performance driven by loan growth and the Webster acquisition"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Net income fell by double digits as higher operating expenses, credit loss expense and lower non-interest income offset revenue growth.",
+        "quote": "Double -digit decline in net income due to a combination of higher operating expenses, credit loss expense and lower non -interest income, offsetting the growth in revenue"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Higher compensation and benefits costs came mainly from the Webster acquisition, which added employees.",
+        "quote": "Higher compensation & benefits was primarily attributable to the acquisition of Webster, which added employees and other related costs"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The presentation calls NII and NIM performance strong but also describes a double-digit decline in net income and higher credit loss expense."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/811830-0000811830-26-000061.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/811830/000081183026000061/a3q26shusafixedincomepre.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/811830/000081183026000061/0000811830-26-000061-index.htm",
+    "saved_at": "2026-12-16T06:12:21+08:00"
+  },
+  {
+    "cik": "1877184",
+    "company": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
+    "accession": "0001193125-26-495917",
+    "release_date": "2026-12-14",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 33.841,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 33,841"
+      },
+      "operating_income": {
+        "value": -35.966,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (35,966"
+      },
+      "net_income": {
+        "value": -35.997,
+        "unit": "USD millions",
+        "quote": "Net loss attributable to common shareholders, basic and diluted | $ | (35,997"
+      },
+      "diluted_eps": {
+        "value": -0.6,
+        "unit": "USD per share",
+        "quote": "Net loss per share attributable to common shareholders, basic and diluted | $ | (0.60"
+      }
+    },
+    "guidance": {
+      "text": "Kestra raised its fiscal 2027 revenue guidance to $143 million, 50% growth on fiscal 2026, from $141 million before.",
+      "quote": "Kestra is increasing its FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26. This compares to prior FY27 revenue guidance of $141 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says revenue grew 50% and gross margin expanded to over 58% in a strong quarter.",
+        "quote": "Kestra delivered another strong quarter of financial performance, generating revenue growth of 50% while expanding gross margin to over 58%,"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin rose to 58.2% from 50.6%, helped by volume, higher revenue per fitting and cost programmes.",
+        "quote": "Gross margin expanded to 58.2% compared to 50.6% in the prior year period, driven by volume leverage, higher revenue per fitting and execution of planned cost improvement programs."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Adjusted operating expenses rose to $43.7 million, mainly because of commercial expansion.",
+        "quote": "The increase was primarily attributable to growth in expenses related to the company’s commercial expansion."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company raised its fiscal 2027 revenue guidance to $143 million.",
+        "quote": "Increased FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it another strong quarter, cites 50% revenue growth and wider gross margin, and the company raises its revenue guidance."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1877184-0001193125-26-495917.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/ck0001877184-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/0001193125-26-495917-index.htm",
+    "saved_at": "2026-12-16T06:12:21+08:00"
   }
 ]
