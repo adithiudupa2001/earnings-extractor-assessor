@@ -4291,5 +4291,109 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/ck0001877184-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/0001193125-26-495917-index.htm",
     "saved_at": "2026-12-16T06:12:21+08:00"
+  },
+  {
+    "cik": "1540159",
+    "company": "Edesa Biotech, Inc.",
+    "accession": "0001171843-26-008070",
+    "release_date": "2026-12-15",
+    "period_end": "2026-09-30",
+    "period_label": "fiscal year ended 30 September 2026, no quarterly figures",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "costs",
+        "claim": "The CFO says manufacturing and clinical preparations for the EB06 vitiligo study led the rise in operating expenses during the year.",
+        "quote": "Edesa's Chief Financial Officer Peter Weiler said the company ramped up manufacturing and clinical preparations for its EB06 vitiligo study during the year, which led the increase in operating expenses"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CFO says equity financings and expected licensing income give the company a stronger balance sheet for fiscal 2027.",
+        "quote": "With the proceeds from our equity financings and the expected non-dilutive capital from our out-licensing agreement, we begin fiscal 2027 with a strengthened balance sheet that positions us well to advance our clinical priorities"
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO calls 2026 a defining year for the company.",
+        "quote": "2026 has been a defining year for Edesa,"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls 2026 a defining year and the CFO speaks of a strengthened balance sheet."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1540159-0001171843-26-008070.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/exh_991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/0001171843-26-008070-index.htm",
+    "saved_at": "2026-12-17T06:12:20+08:00"
+  },
+  {
+    "cik": "108516",
+    "company": "WORTHINGTON ENTERPRISES, INC.",
+    "accession": "0001193125-26-497549",
+    "release_date": "2026-12-15",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 381.061,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 381,061"
+      },
+      "operating_income": {
+        "value": 20.38,
+        "unit": "USD millions",
+        "quote": "Operating income | 20,380"
+      },
+      "net_income": {
+        "value": 42.563,
+        "unit": "USD millions",
+        "quote": "Net earnings attributable to controlling interest | $ | 42,563"
+      },
+      "diluted_eps": {
+        "value": 0.87,
+        "unit": "USD per share",
+        "quote": "Earnings per share on a fully diluted basis (“EPS – diluted”) improved to $0.87 from $0.55 per share"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the company grew organic sales by double digits and improved earnings meaningfully in the quarter.",
+        "quote": "We generated double-digit organic growth and meaningful earnings improvement, with adjusted EBITDA increasing by 33%."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says both segments grew sales, Trade & Specialty Solutions grew earnings strongly, and WAVE and ClarkDietrich contributed more.",
+        "quote": "Our results reflect healthy sales growth across both segments, strong earnings growth within Trade & Specialty Solutions and improved contributions from WAVE and ClarkDietrich."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO sees attractive growth opportunities, including liquid cooling for data centres, but gives no figures.",
+        "quote": "We are encouraged by the progress we're making in several of them, including the growing market for liquid cooling solutions in data centers."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the company delivered again, with double-digit organic growth, and is encouraged by its markets."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/108516-0001193125-26-497549.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
+    "saved_at": "2026-12-17T06:12:20+08:00"
   }
 ]
