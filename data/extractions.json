@@ -4395,5 +4395,127 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
     "saved_at": "2026-12-17T06:12:20+08:00"
+  },
+  {
+    "cik": "898293",
+    "company": "JABIL INC",
+    "accession": "0001628280-26-079456",
+    "release_date": "2026-12-16",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 12546,
+        "unit": "USD millions",
+        "quote": "Net revenue | $ | 12,546"
+      },
+      "operating_income": {
+        "value": 598,
+        "unit": "USD millions",
+        "quote": "Operating income (U.S. GAAP) | $ | 598"
+      },
+      "net_income": {
+        "value": 405,
+        "unit": "USD millions",
+        "quote": "Net income attributable to Jabil Inc. | $ | 405"
+      },
+      "diluted_eps": {
+        "value": 3.88,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share (U.S. GAAP) | $ | 3.88"
+      }
+    },
+    "guidance": {
+      "text": "For the second quarter of fiscal 2027, Jabil expects net revenue of $11.5 billion to $12.5 billion.",
+      "quote": "Net revenue | $11.5 billion to $12.5 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says first-quarter results were well ahead of the company's expectations for revenue, core operating margin and core EPS.",
+        "quote": "Fiscal 2027 is off to an exceptional start, with first quarter results well ahead of our expectations across revenue, core operating margin and core EPS"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says growth was broad, with seven of the eight end markets growing year over year.",
+        "quote": "Importantly, the strength was broad, with seven of our eight end markets growing year over year."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Jabil raises its fiscal 2027 outlook to $50.4 billion in revenue, a 6.5% core operating margin and $22.25 in core EPS.",
+        "quote": "we are raising our fiscal 2027 outlook to $50.4 billion in revenue, 6.5% core operating margin, $22.25 in core EPS and more than $1.8 billion in adjusted free cash flow"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO expects AI-related revenue of about $27.6 billion for fiscal 2027, up 92%.",
+        "quote": "We now expect AI-related revenue of approximately $27.6 billion, up an impressive 92%, across a broader set of customers, capabilities and markets."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the start to the year exceptional, says demand is accelerating and raises the full-year outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/898293-0001628280-26-079456.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm",
+    "saved_at": "2026-12-18T06:12:34+08:00"
+  },
+  {
+    "cik": "1397016",
+    "company": "Optex Systems Holdings Inc",
+    "accession": "0001493152-26-057038",
+    "release_date": "2026-12-16",
+    "period_end": "2026-09-27",
+    "period_label": "fiscal year ended 27 September 2026, no quarterly figures",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "Optex expects lower revenue in fiscal 2027 but expects to stay profitable with positive cash flow.",
+      "quote": "Although we anticipate a reduction in fiscal year 2027 revenue, we expect to remain profitable with positive cash flow"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the company achieved record revenue in the fourth quarter and for the full fiscal year, despite government shutdowns.",
+        "quote": "achieved record revenue not only in the fourth quarter, but also for the full fiscal year"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO cites 7.6% revenue growth, a 3.1-point rise in gross margin and a 10% increase in net income for fiscal 2026.",
+        "quote": "highlighted by 7.6% revenue growth, a 3.1 percentage-point expansion in gross margin, and a 10% increase in net income"
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CEO attributes higher profitability to finishing loss-making legacy contracts, better pricing, product mix and efficiencies.",
+        "quote": "Improved profitability was driven by the completion of legacy loss-making contracts, stronger pricing on newer programs, favorable product mix, and operational efficiencies."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company expects a lower backlog, less military vehicle spending and more competition to reduce Optex Systems segment revenue over the next year.",
+        "quote": "We anticipate that this reduced backlog, together with lower projected military spending on ground system vehicles and increased competition in our periscope product line, will negatively impact revenues over the next twelve months"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO praises record fiscal 2026 results, but the outlook expects lower revenue in fiscal 2027 from a smaller backlog."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1397016-0001493152-26-057038.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/0001493152-26-057038-index.htm",
+    "saved_at": "2026-12-18T06:12:34+08:00"
   }
 ]
