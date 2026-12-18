@@ -1,144 +1,137 @@
 {
-  "fetched_at": "2026-12-17T09:54:28+08:00",
+  "fetched_at": "2026-12-18T08:28:55+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-16",
-    "end": "2026-12-16",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 18,
-  "answered": 18,
+  "requests": 17,
+  "answered": 17,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-16",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-17&enddt=2026-12-17",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 212 ms"
+      "detail": "HTTP 200, 16 KB in 447 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 248 ms"
+      "detail": "HTTP 200, 148 KB in 62 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 163 ms"
+      "detail": "HTTP 200, 156 KB in 20 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 163 ms"
+      "detail": "HTTP 200, 153 KB in 57 ms"
     },
     {
-      "name": "ABM INDUSTRIES INC /DE/ filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/index.json",
+      "name": "Forward Industries, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 186 ms"
+      "detail": "HTTP 200, 1 KB in 93 ms"
     },
     {
-      "name": "ABM INDUSTRIES INC /DE/ press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-ex99_1.htm",
+      "name": "Forward Industries, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_ex9901.htm",
       "ok": true,
-      "detail": "HTTP 200, 591 KB in 214 ms"
+      "detail": "HTTP 200, 154 KB in 113 ms"
     },
     {
-      "name": "Optex Systems Holdings Inc filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/index.json",
+      "name": "BLACKBERRY Ltd filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 116 ms"
+      "detail": "HTTP 200, 2 KB in 87 ms"
     },
     {
-      "name": "Optex Systems Holdings Inc press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/ex99-1.htm",
+      "name": "BLACKBERRY Ltd press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/q3fy27ex-991.htm",
       "ok": true,
-      "detail": "HTTP 200, 85 KB in 58 ms"
+      "detail": "HTTP 200, 649 KB in 144 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 243 ms"
+      "detail": "HTTP 200, 3,175 KB in 45 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 256 ms"
+      "detail": "HTTP 200, 4,447 KB in 71 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 280 ms"
+      "detail": "HTTP 200, 2,745 KB in 79 ms"
     },
     {
-      "name": "ABM INDUSTRIES INC /DE/ company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000771497.json",
+      "name": "Forward Industries, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000038264.json",
       "ok": true,
-      "detail": "HTTP 200, 3,405 KB in 346 ms"
+      "detail": "HTTP 200, 2,299 KB in 89 ms"
     },
     {
-      "name": "Optex Systems Holdings Inc company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001397016.json",
+      "name": "BLACKBERRY Ltd company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001070235.json",
       "ok": true,
-      "detail": "HTTP 200, 2,008 KB in 526 ms"
+      "detail": "HTTP 200, 2,281 KB in 436 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 336 ms"
+      "detail": "HTTP 200, 354 KB in 167 ms"
     },
     {
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 516 ms"
-    },
-    {
-      "name": "STAR GROUP, L.P. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
-      "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 226 ms"
-    },
-    {
-      "name": "COSTCO WHOLESALE CORP /NEW company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
-      "ok": true,
-      "detail": "HTTP 200, 3,644 KB in 374 ms"
+      "detail": "HTTP 200, 2,531 KB in 420 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 400 ms"
+      "detail": "HTTP 200, 3,975 KB in 256 ms"
+    },
+    {
+      "name": "JABIL INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898293.json",
+      "ok": true,
+      "detail": "HTTP 200, 3,854 KB in 86 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000038264.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000074046.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000108516.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000771497.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000909832.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001002590.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000898293.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001070235.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001397016.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001851484.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1397016_000149315226057038_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1397016_000149315226057038_index.json",
-    "www.sec.gov_Archives_edgar_data_771497_000119312526498453_abm-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_771497_000119312526498453_index.json"
+    "www.sec.gov_Archives_edgar_data_1070235_000107023526000164_index.json",
+    "www.sec.gov_Archives_edgar_data_1070235_000107023526000164_q3fy27ex-991.htm",
+    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_forward_ex9901.htm",
+    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_index.json"
   ]
 }
