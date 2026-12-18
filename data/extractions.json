@@ -4517,5 +4517,49 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/0001493152-26-057038-index.htm",
     "saved_at": "2026-12-18T06:12:34+08:00"
+  },
+  {
+    "cik": "319655",
+    "company": "SAN JUAN BASIN ROYALTY TRUST",
+    "accession": "0001193125-26-502461",
+    "release_date": "2026-12-18",
+    "period_end": "2026-10-31",
+    "period_label": "monthly distribution declared 18 December 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/319655-0001193125-26-502461.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/sjt-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
+    "saved_at": "2026-12-19T06:12:27+08:00"
+  },
+  {
+    "cik": "1724009",
+    "company": "PermRock Royalty Trust",
+    "accession": "0001193125-26-502578",
+    "release_date": "2026-12-18",
+    "period_end": "2026-10-31",
+    "period_label": "monthly distribution declared 18 December 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/1724009-0001193125-26-502578.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/prt-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
+    "saved_at": "2026-12-19T06:12:27+08:00"
   }
 ]
