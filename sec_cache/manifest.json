@@ -1,137 +1,107 @@
 {
-  "fetched_at": "2026-12-18T08:58:25+08:00",
+  "fetched_at": "2026-12-19T08:24:23+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-17",
-    "end": "2026-12-17",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 17,
-  "answered": 17,
+  "requests": 13,
+  "answered": 11,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-17&enddt=2026-12-17",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-18&enddt=2026-12-18",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 239 ms"
+      "detail": "HTTP 200, 8 KB in 390 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 28 ms"
+      "detail": "HTTP 200, 148 KB in 248 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 36 ms"
+      "detail": "HTTP 200, 156 KB in 75 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 24 ms"
-    },
-    {
-      "name": "Forward Industries, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/index.json",
-      "ok": true,
-      "detail": "HTTP 200, 1 KB in 170 ms"
-    },
-    {
-      "name": "Forward Industries, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_ex9901.htm",
-      "ok": true,
-      "detail": "HTTP 200, 154 KB in 96 ms"
-    },
-    {
-      "name": "BLACKBERRY Ltd filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/index.json",
-      "ok": true,
-      "detail": "HTTP 200, 2 KB in 91 ms"
-    },
-    {
-      "name": "BLACKBERRY Ltd press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/q3fy27ex-991.htm",
-      "ok": true,
-      "detail": "HTTP 200, 649 KB in 120 ms"
+      "detail": "HTTP 200, 153 KB in 62 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 265 ms"
+      "detail": "HTTP 200, 3,175 KB in 128 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 59 ms"
+      "detail": "HTTP 200, 4,447 KB in 196 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 34 ms"
-    },
-    {
-      "name": "Forward Industries, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000038264.json",
-      "ok": true,
-      "detail": "HTTP 200, 2,299 KB in 29 ms"
-    },
-    {
-      "name": "BLACKBERRY Ltd company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001070235.json",
-      "ok": true,
-      "detail": "HTTP 200, 2,281 KB in 229 ms"
+      "detail": "HTTP 200, 2,745 KB in 108 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 151 ms"
+      "detail": "HTTP 200, 354 KB in 312 ms"
     },
     {
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 75 ms"
+      "detail": "HTTP 200, 2,531 KB in 132 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 414 ms"
+      "detail": "HTTP 200, 3,975 KB in 150 ms"
     },
     {
       "name": "JABIL INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898293.json",
       "ok": true,
-      "detail": "HTTP 200, 3,854 KB in 39 ms"
+      "detail": "HTTP 200, 3,854 KB in 284 ms"
+    },
+    {
+      "name": "SAN JUAN BASIN ROYALTY TRUST company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000319655.json",
+      "ok": false,
+      "detail": "HTTP 404 from data.sec.gov: the address was not found"
+    },
+    {
+      "name": "PermRock Royalty Trust company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001724009.json",
+      "ok": false,
+      "detail": "HTTP 404 from data.sec.gov: the address was not found"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000038264.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000074046.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000108516.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000898293.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001070235.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001851484.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
-    "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1070235_000107023526000164_index.json",
-    "www.sec.gov_Archives_edgar_data_1070235_000107023526000164_q3fy27ex-991.htm",
-    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_forward_ex9901.htm",
-    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_index.json"
+    "efts.sec.gov_search-index_from0.json"
   ]
 }
