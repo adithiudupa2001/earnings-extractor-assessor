@@ -4561,5 +4561,140 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/prt-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
     "saved_at": "2026-12-19T06:12:27+08:00"
+  },
+  {
+    "cik": "33002",
+    "company": "ENNIS, INC.",
+    "accession": "0001193125-26-504523",
+    "release_date": "2026-12-21",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 100.018,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 100,018"
+      },
+      "operating_income": {
+        "value": 13.461,
+        "unit": "USD millions",
+        "quote": "Income from operations | 13,461"
+      },
+      "net_income": {
+        "value": 9.869,
+        "unit": "USD millions",
+        "quote": "Net earnings | $ | 9,869"
+      },
+      "diluted_eps": {
+        "value": 0.39,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.39"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Quarterly revenue was essentially flat on last year, while nine-month revenue rose 1.6%.",
+        "quote": "Revenues were essentially unchanged from the prior-year quarter, while revenues for the first nine months increased $4.6 million, or 1.6%."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross profit margin fell to 30.4% from 31.9% a year earlier because of higher input costs.",
+        "quote": "Gross profit margin was 30.4% compared to 31.9% in the prior-year quarter, reflecting higher input costs."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Employee medical costs rose by about $800,000 from the preceding quarter, and consolidation and relocation costs also affected operating income.",
+        "quote": "Operating income was also affected by an approximately $800,000 increase in employee medical costs compared to the preceding quarter, as well as costs associated with consolidating manufacturing operations and relocating facilities as leases expire."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company expects further moving and relocation costs until the site changes are completed.",
+        "quote": "We expect to incur additional moving and relocation costs as these transitions are completed."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls the financial position strong, but also cites higher input costs, higher medical costs and more relocation costs to come."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/33002-0001193125-26-504523.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/ebf-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/0001193125-26-504523-index.htm",
+    "saved_at": "2026-12-22T06:12:27+08:00"
+  },
+  {
+    "cik": "740664",
+    "company": "R F INDUSTRIES LTD",
+    "accession": "0001437749-26-040448",
+    "release_date": "2026-12-21",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 24.896,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 24,896"
+      },
+      "operating_income": {
+        "value": 1.711,
+        "unit": "USD millions",
+        "quote": "Operating income | 1,711"
+      },
+      "net_income": {
+        "value": 5.238,
+        "unit": "USD millions",
+        "quote": "Consolidated net income | $ | 5,238"
+      },
+      "diluted_eps": {
+        "value": 0.46,
+        "unit": "USD per share",
+        "quote": "Earnings per share - Diluted | $ | 0.46"
+      }
+    },
+    "guidance": {
+      "text": "The company believes it is well positioned for another year of profitable growth in fiscal 2027, led by its integrated systems business; it gives no figures.",
+      "quote": "Based on what we see today, we believe we are well positioned for another year of profitable growth in fiscal 2027, led by our integrated systems business."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "Fourth-quarter operating income rose 89% on last year, which the CEO says shows operating leverage.",
+        "quote": "we increased fourth-quarter operating income by 89% year-over-year, demonstrating the operating leverage in our business."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The changing revenue mix lowered gross margin, which stayed above the company's 30% objective.",
+        "quote": "While our evolving revenue mix resulted in lower gross margin, we continued to operate well above our 30% gross margin objective and exceeded our 10% adjusted EBITDA margin objective for the second consecutive quarter."
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "Quarterly and annual revenue were records, full-year operating income rose 166% and the cash balance more than doubled.",
+        "quote": "we delivered record quarterly and annual revenue, increased full-year operating income by 166% and more than doubled our cash balance"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The pace of growth depends partly on when customers deploy and on winning new business.",
+        "quote": "The pace of growth will depend in part on the timing of customer deployments and the conversion of new business opportunities."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of a strong finish to another breakout year and of being well positioned, with lower gross margin and deployment timing as the only cautions."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/740664-0001437749-26-040448.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/0001437749-26-040448-index.htm",
+    "saved_at": "2026-12-22T06:12:27+08:00"
   }
 ]

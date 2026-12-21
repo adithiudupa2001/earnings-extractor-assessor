@@ -1,0 +1,159 @@
+Company: R F INDUSTRIES LTD (CIK 740664)
+Accession: 0001437749-26-040448
+Results released: 2026-12-21
+Press release: https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm
+Filing: https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/0001437749-26-040448-index.htm
+Saved: 2026-12-22T06:12:27+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ex_1060179.htm EXHIBIT 99.1
+Exhibit 99.1
+RF Industries Reports Fourth Quarter and Fiscal Year 2026 Financial Results
+Record Fourth Quarter and Full-Year Revenue, Both Up 10% Year-Over-Year
+Full-Year Operating Income Increased 166%, Demonstrating the Company’s Operating Leverage
+Direct Air Cooling (DAC) Sales Meaningfully Exceeded $10 Million Annual Revenue Objective
+Well Positioned for Continued Profitable Growth in Fiscal 2027, Led by Integrated Systems
+SAN DIEGO, CA / ACCESS Newswire / December 21, 2026 / RF Industries, Ltd. (NASDAQ: RFIL), a national manufacturer and marketer of interconnect products and systems, today announced financial results for the fourth quarter and fiscal year 2026 ended October 31, 2026.
+Fourth Quarter Fiscal 2026 Financial Highlights:
+● | Net sales were a record $24.9 million, a 10% increase from $22.7 million in the prior year period.
+● | Gross profit margin was 33.1%, exceeding the Company’s 30% objective by 310 basis points. This compares to 36.8% in the prior year period.
+● | Operating income increased 89% to $1.7 million from $903,000 in the prior year period.
+● | GAAP net income was $5.2 million, or $0.46 per diluted share, compared to $174,000, or $0.02 per diluted share, in the prior year period. Fourth quarter GAAP net income included a non-cash income tax benefit of $3.7 million associated with the reversal of a deferred tax asset valuation allowance.
+● | Non-GAAP net income increased 6% to $2.3 million, or $0.20 per diluted share, compared to non-GAAP net income of $2.1 million, or $0.20 per diluted share, in the prior year period.
+● | Adjusted EBITDA increased 1% to $2.62 million from $2.60 million in the prior year period. Adjusted EBITDA as a percentage of net sales was 10.5%, exceeding the Company's 10% objective for the second consecutive quarter.
+● | Fourth quarter bookings increased 27% to $23.5 million from $18.5 million in the prior year period. Backlog at quarter-end increased 10% to $17.1 million from $15.5 million at the prior fiscal year end. As of December 21, 2026, the backlog totaled $16.6 million.
+● | Cash and cash equivalents increased to $11.6 million from $5.1 million at the prior fiscal year-end, while outstanding borrowings under the revolving credit facility declined to $5.4 million from $7.8 million at the prior fiscal year-end.
+Fiscal 2026 Financial Highlights:
+● | Net sales were a record $88.5 million, a 10% increase from $80.6 million in the prior year period.
+● | Gross profit margin was 34.1%, above the Company’s 30% objective and an improvement of 90 basis points from 33.2% in the prior year period.
+● | Operating income increased 166% to $4.7 million from $1.8 million in the prior year period.
+● | GAAP net income was $7.5 million, or $0.65 per diluted share, compared to $75,000, or $0.01 per diluted share, in the prior year period. GAAP net income included a non-cash income tax benefit of $3.7 million in the fourth quarter associated with the reversal of a deferred tax asset valuation allowance.
+● | Non-GAAP net income increased 56% to $6.8 million, or $0.59 per diluted share, compared to non-GAAP net income of $4.4 million, or $0.40 per diluted share, in the prior year period.
+● | Adjusted EBITDA increased 35% to $8.3 million from $6.1 million in the prior year period. Adjusted EBITDA as a percentage of net sales increased to 9.4% from 7.6% in the prior year period.
+See "Note Regarding Use of Non-GAAP Financial Measures," "Unaudited Reconciliation of GAAP to Non-GAAP Net Income," "Unaudited Reconciliation of Net Income to Adjusted EBITDA" and the description of bookings and backlog below for additional information.
+Business and Operational Highlights:
+● | Business Diversification: Achieved a more balanced revenue mix across the Company's three primary product categories, interconnect, custom cabling and integrated systems, each representing approximately one-third of sales in fiscal 2026.
+● | Thermal Cooling Growth and Adoption:
+○ | Integrated systems sales increased $4.6 million sequentially in the fourth quarter, driven primarily by DAC solutions, with full-year DAC sales meaningfully exceeding the $10 million annual revenue objective.
+○ | Expanded the installed base of patented DAC solutions to several thousand sites, demonstrating cooling-related energy savings of up to 75% in certain applications.
+● | Customer and Market Expansion:
+○ | Strengthened relationships with leading wireless carriers, including the renewal of a multi-year master services agreement with a Tier 1 carrier for thermal cooling solutions.
+○ | Advanced customer trials for DAC solutions in additional markets, including cable, wireline telecommunications and edge data centers.
+● | Operational Efficiency: Increased annual revenue by 10% while reducing operating expenses as a percentage of sales and lowering year-end inventory by 9%, demonstrating the Company's ability to scale its business efficiently.
+Management Commentary
+“The fourth quarter marked a strong finish to another breakout year for RFI, in which we delivered record quarterly and annual revenue, increased full-year operating income by 166% and more than doubled our cash balance,” said Rob Dawson, Chief Executive Officer of RF Industries. “These results reflect the success of our strategy to diversify our business, increase sales of higher-value solutions and create a more efficient operating model. We have established a strong and resilient base of business across products, customers and end markets, which provides a foundation for pursuing larger, more differentiated opportunities.
+“The acceleration of our integrated systems business in the fourth quarter, led by our DAC solutions, demonstrates the growth potential of this strategy. While our evolving revenue mix resulted in lower gross margin, we continued to operate well above our 30% gross margin objective and exceeded our 10% adjusted EBITDA margin objective for the second consecutive quarter. Importantly, we increased fourth-quarter operating income by 89% year-over-year, demonstrating the operating leverage in our business. We are particularly encouraged by the growing adoption of our thermal cooling solutions and the opportunities to expand our presence within existing customer accounts and across new markets.
+“Based on what we see today, we believe we are well positioned for another year of profitable growth in fiscal 2027, led by our integrated systems business. The pace of growth will depend in part on the timing of customer deployments and the conversion of new business opportunities. Our stronger financial position and disciplined cost structure give us the flexibility to pursue these opportunities while continuing to improve the earnings power of the business.”
+Conference Call and Webcast
+RF Industries management will host a conference call and live webcast today (December 21, 2026) at 4:30 p.m. Eastern Time (1:30 p.m. Pacific Time) to discuss its fiscal fourth quarter and fiscal 2026 financial results. To access the live call, dial 888-506-0062 (US and Canada) or 973-528-0011 (international) and give the participant access code 253143. A live and archived audio webcast of the call will also be available on the Investor Relations section of RFI’s website at www.rfindustries.com.
+About RF Industries
+Connecting the next generation with tomorrow's technology, RF Industries designs and manufactures a broad range of interconnect products across diversified, growing markets, including wireless/wireline telecom, data communications and industrial. The Company's products include high-performance components used in commercial applications such as RF connectors and adapters, RF passives including dividers, directional couplers and filters, coaxial cables, data cables, wire harnesses, fiber optic cables, custom cabling, energy-efficient cooling systems, and integrated small cell enclosures. The Company is headquartered in San Diego, California with additional operations in New York, Connecticut, and New Jersey. Please visit the RF Industries’ website at www.rfindustries.com.
+Forward-Looking Statements
+This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, with respect to future events. Forward-looking statements include, among others, statements concerning our expectations about profitability, revenues, industry trends, markets and any growth trajectory thereof, including our outlook for fiscal 2027, our ability to sustain our operating leverage, demand for and adoption of our products, including our thermal cooling solutions, backlog, financial goals, growth opportunities and the expected benefits and desirability of our products, in each case which are subject to a number of factors that could cause actual results to differ materially. Factors that could cause or contribute to such differences include, but are not limited to: our ability to meet customer demand through pricing and product offerings and efficient inventory and distribution channel management; our ability to continue to source our raw materials and products from our suppliers and manufacturers, particularly those in Asia; the impact of enacted and proposed tariffs that may affect the cost or availability of our products or raw materials sourced internationally; the impact of inflation and rising raw material, labor and energy costs and our ability to offset such increases through price adjustments; the market demand for our products, which market demand is dependent in large part on the state of the telecommunications industry; our ability to continue as a going concern; our ability to remain in compliance with our existing capital loan terms and financial covenants; our ability to raise additional capital on acceptable terms, or at all; whether plans to develop 5G networks accelerate as expected, as well as our ability to meet any such demand; our ability to finance the expansion of our business or complete acquisitions; the effect of future business acquisitions and dispositions; the incurrence of impairment charges; cybersecurity incidents or other disruptions to our information systems; claims that our products infringe the intellectual property rights of others; the volatility of the trading price of our common stock; our reliance on certain distributors and customers for a significant portion of anticipated revenues; and competition. Further discussion of these and other potential risks and uncertainties may be found in our public filings with the Securities and Exchange Commission (www.sec.gov) including our Annual Report on Form 10-K and Quarterly Reports on Form 10-Q. All forward-looking statements are based upon information available to us on the date they are published, and we undertake no obligation to publicly update or revise any forward-looking statements to reflect events or new information after the date of this release.
+Note Regarding Use of Non-GAAP Financial Measures
+To supplement our unaudited condensed financial statements presented in accordance with U.S. generally accepted accounting principles (GAAP), this earnings release and the accompanying tables and the related earnings conference call contain certain non-GAAP financial measures, including adjusted earnings before interest, taxes, depreciation, amortization (Adjusted EBITDA), non-GAAP net income (loss) and non-GAAP earnings (loss) per share, basic and diluted (non-GAAP EPS).
+We believe these financial measures provide useful information to investors with which to analyze our operating trends and performance by excluding certain non-cash and other one-time expenses that we believe are not indicative of our operating results.
+In computing Adjusted EBITDA, non-GAAP net income (loss) and non-GAAP EPS, we exclude stock-based compensation expense, which represents non-cash charges for the fair value of stock options and other non-cash awards granted to employees, non-cash and other one-time charges, severance, amortization expense and provision for income taxes. For Adjusted EBITDA, we also exclude depreciation and interest expense. Because of varying available valuation methodologies, subjective assumptions, and the variety of equity instruments that can impact a company's non-cash operating expenses, we believe that providing non-GAAP financial measures that exclude non-cash expense and non-recurring costs and expenses allows for meaningful comparisons between our core business operating results and those of other companies, as well as providing us with an important tool for financial and operational decision-making and for evaluating our own core business operating results over different periods of time.
+Our Adjusted EBITDA, non-GAAP net income (loss) and non-GAAP EPS measures may not provide information that is directly comparable to that provided by other companies in our industry, as other companies in our industry may calculate non-GAAP financial results differently, particularly related to non-recurring, unusual items. Our Adjusted EBITDA, non-GAAP net income (loss) and non-GAAP EPS are not measurements of financial performance under GAAP and should not be considered as an alternative to operating or net income or as an indication of operating performance or any other measure of performance derived in accordance with GAAP. We do not consider these non-GAAP measures to be a substitute for, or superior to, the information provided by GAAP financial results. Non-GAAP financial measures are subject to limitations and should be read only in conjunction with the Company's consolidated financial statements prepared in accordance with GAAP. We believe that these non-GAAP measures have limitations in that they do not reflect all of the amounts associated with our GAAP results of operations. We compensate for the limitations of non-GAAP financial measures by relying upon GAAP results to gain a complete picture of our performance. A reconciliation of specific adjustments to GAAP results is provided in the last two tables at the end of this press release.
+In addition, we have included order bookings and backlog in this earnings release. Bookings represent new orders that have been received inclusive of any modification or cancellation of previous orders. Backlog represents orders that have been received where revenue has not been recognized as of the specified date. We believe both bookings and backlog are indicators of future revenues that the Company expects to generate based on orders that management believes to be firm.
+# # #
+RF Industries Investor Contact:
+Matt Glover and Greg Robles
+Gateway Group, Inc.
+RFIL@gateway-grp.com
+RF INDUSTRIES, LTD. AND SUBSIDIARIES
+CONDENSED CONSOLIDATED BALANCE SHEETS
+(In thousands, except share and per share amounts)
+Oct. 31, | Oct. 31,
+2026 | 2025
+(unaudited) | (audited)
+ASSETS
+CURRENT ASSETS
+Cash and cash equivalents | $ | 11,566 | $ | 5,079
+Trade accounts receivable, net | 14,001 | 14,871
+Inventories | 12,557 | 13,735
+Other current assets | 1,679 | 1,284
+TOTAL CURRENT ASSETS | 39,803 | 34,969
+Property and equipment, net | 3,838 | 4,229
+Operating right-of-use asset, net | 12,767 | 13,848
+Goodwill | 8,085 | 8,085
+Amortizable intangible assets, net | 8,621 | 10,264
+Non-amortizable intangible assets | 1,174 | 1,174
+Deferred tax assets | 3,289 | -
+Other assets | 489 | 477
+TOTAL ASSETS | $ | 78,066 | $ | 73,046
+LIABILITIES AND STOCKHOLDERS' EQUITY
+CURRENT LIABILITIES
+Accounts payable and accrued expenses | $ | 11,371 | $ | 10,746
+Line of credit | 5,419 | 7,836
+Current portion of operating lease liabilities | 2,273 | 2,054
+Income taxes payable | - | 260
+TOTAL CURRENT LIABILITIES | 19,063 | 20,896
+Operating lease liabilities | 14,966 | 16,699
+Deferred tax liabilities | - | 247
+TOTAL LIABILITIES | 34,029 | 37,842
+COMMITMENTS AND CONTINGENCIES
+STOCKHOLDERS' EQUITY
+Common stock, authorized 20,000,000 shares of $0.01 par value; 10,875,862 and 10,713,801 shares issued and outstanding at October 31, 2026 and 2025, respectively | 109 | 107
+Additional paid-in capital | 29,372 | 28,050
+Retained earnings | 14,556 | 7,047
+TOTAL STOCKHOLDERS' EQUITY | 44,037 | 35,204
+TOTAL LIABILITIES AND STOCKHOLDERS' EQUITY | $ | 78,066 | $ | 73,046
+RF INDUSTRIES, LTD. AND SUBSIDIARIES
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS
+(In thousands, except share and per share amounts)
+Three Months Ended | Fiscal Year Ended
+October 31, | October 31,
+2026 | 2025 | 2026 | 2025
+(unaudited) | (audited) | (unaudited) | (audited)
+Net sales | $ | 24,896 | $ | 22,686 | $ | 88,517 | $ | 80,586
+Cost of sales | 16,666 | 14,335 | 58,362 | 53,850
+Gross profit | 8,230 | 8,351 | 30,155 | 26,736
+Operating expenses:
+Engineering | 952 | 858 | 3,794 | 2,982
+Selling and general | 5,567 | 6,590 | 21,617 | 21,969
+Total operating expenses | 6,519 | 7,448 | 25,411 | 24,951
+Operating income | 1,711 | 903 | 4,744 | 1,785
+Other expense | (133 | ) | (251 | ) | (718 | ) | (972 | )
+Income before provision for income taxes | 1,578 | 652 | 4,026 | 813
+(Benefit) provision for income taxes | (3,660 | ) | 478 | (3,483 | ) | 738
+Consolidated net income | $ | 5,238 | $ | 174 | $ | 7,509 | $ | 75
+Earnings per share - Basic | $ | 0.48 | $ | 0.02 | $ | 0.69 | $ | 0.01
+Earnings per share - Diluted | $ | 0.46 | $ | 0.02 | $ | 0.65 | $ | 0.01
+Weighted average shares outstanding:
+Basic | 10,864,773 | 10,692,169 | 10,820,978 | 10,647,587
+Diluted | 11,422,566 | 10,980,051 | 11,467,836 | 10,770,802
+RF INDUSTRIES, LTD. AND SUBSIDIARIES
+Unaudited Reconciliation of GAAP to Non-GAAP Net Income
+(In thousands, except share and per share amounts)
+Three Months Ended | Fiscal Year Ended
+October 31, | October 31,
+2026 | 2025 | 2026 | 2025
+Consolidated net income | $ | 5,238 | $ | 174 | $ | 7,509 | $ | 75
+(Benefit) provision for income taxes | (3,660 | ) | 478 | (3,483 | ) | 738
+Stock-based compensation expense | 281 | 231 | 1,105 | 872
+Non-cash and other one-time charges | - | 855 | - | 978
+Severance | - | - | - | 51
+Amortization expense | 410 | 410 | 1,643 | 1,643
+Non-GAAP net income | $ | 2,269 | $ | 2,148 | $ | 6,774 | $ | 4,357
+Non-GAAP earnings per share:
+Basic | $ | 0.21 | $ | 0.20 | $ | 0.63 | $ | 0.41
+Diluted | $ | 0.20 | $ | 0.20 | $ | 0.59 | $ | 0.40
+Weighted average shares outstanding
+Basic | 10,864,773 | 10,692,169 | 10,820,978 | 10,647,587
+Diluted | 11,422,566 | 10,980,051 | 11,467,836 | 10,770,802
+RF INDUSTRIES, LTD. AND SUBSIDIARIES
+Unaudited Reconciliation of Net Income to Adjusted EBITDA
+(In thousands)
+Three Months Ended | Fiscal Year Ended
+October 31, | October 31,
+2026 | 2025 | 2026 | 2025
+Consolidated net income | $ | 5,238 | $ | 174 | $ | 7,509 | $ | 75
+Stock-based compensation expense | 281 | 231 | 1,105 | 872
+Non-cash and other one-time charges | - | 855 | - | 978
+Severance | - | - | - | 51
+Amortization expense | 410 | 410 | 1,643 | 1,643
+Depreciation expense | 221 | 204 | 830 | 819
+Other expense | 133 | 251 | 718 | 972
+(Benefit) provision for income taxes | (3,660 | ) | 478 | (3,483 | ) | 738
+Adjusted EBITDA | $ | 2,623 | $ | 2,603 | $ | 8,322 | $ | 6,148
