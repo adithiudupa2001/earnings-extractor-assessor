@@ -4696,5 +4696,74 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/0001437749-26-040448-index.htm",
     "saved_at": "2026-12-22T06:12:27+08:00"
+  },
+  {
+    "cik": "1000230",
+    "company": "OPTICAL CABLE CORP",
+    "accession": "0001437749-26-040490",
+    "release_date": "2026-12-21",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 27.135,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 27,135"
+      },
+      "operating_income": {
+        "value": 3.362,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 3,362"
+      },
+      "net_income": {
+        "value": 3.087,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 3,087"
+      },
+      "diluted_eps": {
+        "value": 0.35,
+        "unit": "USD per share",
+        "quote": "Basic and diluted | $ | 0.35"
+      }
+    },
+    "guidance": {
+      "text": "The company believes there are significant opportunities for further growth as it begins fiscal year 2027; it gives no figures.",
+      "quote": "As we begin fiscal year 2027, we believe there are significant opportunities for further growth ahead"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says net sales rose 23.3% for the year and 36.8% in the fourth quarter on demand at home and abroad.",
+        "quote": "Net sales increased 23.3% for the year and 36.8% in the fourth quarter, reflecting robust domestic and international demand in our enterprise, data center, and various other specialty target market sectors."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says gross profit rose 44.7% for the year and 68.4% in the fourth quarter.",
+        "quote": "Gross profit increased 44.7% for the year and 68.4% in the fourth quarter."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Fourth-quarter gross profit margin rose to 39.2% from 31.9% a year earlier.",
+        "quote": "Gross profit margin increased to 39.2% in the fourth quarter of fiscal year 2026, compared to 31.9% for the same period in fiscal year 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "Fourth-quarter SG&A expenses rose to $7.3 million from $6.0 million, mainly on employee and contracted sales personnel costs.",
+        "quote": "SG&A expenses increased to $7.3 million in the fourth quarter of fiscal year 2026, compared to $6.0 million during the same period in fiscal year 2025, primarily as a result of increases in employee and contracted sales personnel-related costs."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it a record year with strong financial results, and is encouraged by its successes and excited to build on momentum."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1000230-0001437749-26-040490.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/ex_1060514.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/0001437749-26-040490-index.htm",
+    "saved_at": "2026-12-23T06:12:27+08:00"
   }
 ]
