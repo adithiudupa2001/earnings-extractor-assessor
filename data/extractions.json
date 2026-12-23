@@ -4765,5 +4765,139 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/ex_1060514.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/0001437749-26-040490-index.htm",
     "saved_at": "2026-12-23T06:12:27+08:00"
+  },
+  {
+    "cik": "1045942",
+    "company": "Track Group, Inc.",
+    "accession": "0001437749-26-040554",
+    "release_date": "2026-12-22",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 9.8,
+        "unit": "USD millions",
+        "quote": "Total Q4 FY26 revenue of $9.8 million increased approximately 7.5% compared to $9.1 million in Q4 FY25."
+      },
+      "operating_income": {
+        "value": 0.481,
+        "unit": "USD millions",
+        "quote": "Total Q4 FY26 operating income of $481 thousand increased approximately 50% compared to $321 thousand in Q4 FY25."
+      },
+      "net_income": {
+        "value": -0.127,
+        "unit": "USD millions",
+        "quote": "Net income (loss) attributable to common shareholders | $ | (127 | )"
+      },
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "For fiscal 2027 the company expects organic revenue growth, material growth in underlying profitability and a continued material reduction in capital expenditures; it gives no figures.",
+      "quote": "For FY27, we expect organic growth in revenue year over year and material growth in underlying profitability year over year with a continued material reduction in ongoing capital expenditures."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Fiscal-year revenue growth came mainly from contract wins and expansions in Florida, Illinois, Indiana and Canada.",
+        "quote": "The increase in revenue was driven principally by contract wins and expansions in Florida, Illinois, Indiana and Canada."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Fourth-quarter operating income rose about 50% from a year earlier, to $481 thousand.",
+        "quote": "Total Q4 FY26 operating income of $481 thousand increased approximately 50% compared to $321 thousand in Q4 FY25."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CEO says the server migration, expected to save over $2 million a year, is a few months behind schedule.",
+        "quote": "While the expected size of the ongoing benefit here is intact, the ongoing project is behind schedule by a few months."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says recapitalization and refinancing cut outstanding debt by more than half.",
+        "quote": "Financially, our comprehensive recapitalization and refinancing transactions reduced outstanding debt by more than half overnight, materially strengthening our balance sheet and enhancing financial flexibility."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a transformational year with tangible results, while saying the server migration is a few months behind schedule."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1045942-0001437749-26-040554.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/ex_1061442.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm",
+    "saved_at": "2026-12-24T06:12:20+08:00"
+  },
+  {
+    "cik": "723531",
+    "company": "PAYCHEX INC",
+    "accession": "0000723531-26-000011",
+    "release_date": "2026-12-22",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 1626.0,
+        "unit": "USD millions",
+        "quote": "Total revenue | $ | 1,626.0"
+      },
+      "operating_income": {
+        "value": 573.8,
+        "unit": "USD millions",
+        "quote": "Operating income | $ | 573.8"
+      },
+      "net_income": {
+        "value": 401.1,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 401.1"
+      },
+      "diluted_eps": {
+        "value": 1.13,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 1.13"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2027 the company expects total revenue growth of 5% to 6%, unchanged from its earlier outlook.",
+      "quote": "Total revenue growth | 5% to 6% | No change"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Total revenue rose 4% to $1.6 billion, held back by about 150 basis points from one-off items in the prior-year quarter.",
+        "quote": "Total revenue increased 4% to $1.6 billion. Growth was moderated by a nonrecurring revenue synergy and investment portfolio gains realized in the prior-year period, which resulted in a headwind of approximately 150 basis points."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Operating income was about flat, while adjusted operating income grew 1%.",
+        "quote": "Operating income remained relatively flat at $573.8 million, and adjusted operating income grew 1% to $656.9 million."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Operating margin fell to 35.3% from 36.7%, and adjusted operating margin to 40.4% from 41.7%.",
+        "quote": "Operating margin was 35.3% compared to 36.7% and adjusted operating margin* was 40.4% compared to 41.7%."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says strength in PEO gave the company the confidence to raise its fiscal 2027 outlook for that category.",
+        "quote": "Continued strength in PEO, our highest lifetime value solution, gave us the confidence to raise our fiscal 2027 outlook for that category."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO cites continued strength in HR advisory solutions, steady normalized growth and solid progress on strategic priorities."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/723531-0000723531-26-000011.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/0000723531-26-000011-index.htm",
+    "saved_at": "2026-12-24T06:12:20+08:00"
   }
 ]
