@@ -548,6 +548,15 @@
       "results_filings": 8,
       "new": 5,
       "offline": false
+    },
+    {
+      "run_at": "2026-12-25T06:12:21+08:00",
+      "start": "2026-12-23",
+      "end": "2026-12-24",
+      "hits": 11,
+      "results_filings": 6,
+      "new": 6,
+      "offline": false
     }
   ],
   "filings": {
@@ -62324,7 +62333,102 @@
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm",
       "first_seen": "2026-12-24T06:12:20+08:00"
+    },
+    "0001213900-26-132617": {
+      "accession": "0001213900-26-132617",
+      "file_date": "2026-12-23",
+      "company": "CITIUS ONCOLOGY, INC.",
+      "tickers": [
+        "CTOR"
+      ],
+      "cik": "1851484",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/0001213900-26-132617-index.htm",
+      "first_seen": "2026-12-25T06:12:21+08:00"
+    },
+    "0001213900-26-132618": {
+      "accession": "0001213900-26-132618",
+      "file_date": "2026-12-23",
+      "company": "Citius Pharmaceuticals, Inc.",
+      "tickers": [
+        "CTXR"
+      ],
+      "cik": "1506251",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/0001213900-26-132618-index.htm",
+      "first_seen": "2026-12-25T06:12:21+08:00"
+    },
+    "0001437749-26-040702": {
+      "accession": "0001437749-26-040702",
+      "file_date": "2026-12-23",
+      "company": "DAILY JOURNAL CORP",
+      "tickers": [
+        "DJCO"
+      ],
+      "cik": "783412",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
+      "first_seen": "2026-12-25T06:12:21+08:00"
+    },
+    "0001193125-26-507720": {
+      "accession": "0001193125-26-507720",
+      "file_date": "2026-12-23",
+      "company": "Fidelity Core Real Estate Fund",
+      "tickers": [],
+      "cik": "1953520",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1953520/000119312526507720/0001193125-26-507720-index.htm",
+      "first_seen": "2026-12-25T06:12:21+08:00"
+    },
+    "0001726978-26-000103": {
+      "accession": "0001726978-26-000103",
+      "file_date": "2026-12-23",
+      "company": "Goosehead Insurance, Inc.",
+      "tickers": [
+        "GSHD"
+      ],
+      "cik": "1726978",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/0001726978-26-000103-index.htm",
+      "first_seen": "2026-12-25T06:12:21+08:00"
+    },
+    "0001493152-26-058209": {
+      "accession": "0001493152-26-058209",
+      "file_date": "2026-12-23",
+      "company": "SRX Global Inc.",
+      "tickers": [
+        "SRXH"
+      ],
+      "cik": "1471727",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/0001493152-26-058209-index.htm",
+      "first_seen": "2026-12-25T06:12:21+08:00"
     }
   },
-  "updated_at": "2026-12-24T06:12:20+08:00"
+  "updated_at": "2026-12-25T06:12:21+08:00"
 }

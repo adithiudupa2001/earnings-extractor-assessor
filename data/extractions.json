@@ -4899,5 +4899,109 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/0000723531-26-000011-index.htm",
     "saved_at": "2026-12-24T06:12:20+08:00"
+  },
+  {
+    "cik": "1471727",
+    "company": "SRX Global Inc.",
+    "accession": "0001493152-26-058209",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "fiscal year ended 30 September 2026, no quarterly figures",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Full-year net sales rose 92% to $12.6 million, largely because Halo contributed a full year rather than just over five months.",
+        "quote": "Net sales increased 92% to $12.6 million from $6.5 million in fiscal 2025, largely reflecting a full year of Halo operations compared with just over five months following the April 2025 reverse merger."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Full-year gross margin widened by about 940 basis points to 32.8%.",
+        "quote": "Gross profit increased to $4.1 million from $1.5 million, with gross margin expanding approximately 940 basis points to 32.8% from 23.4%."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The full-year consolidated net loss narrowed to $21.7 million; the prior year included a $36.4 million loss from discontinued operations.",
+        "quote": "Consolidated net loss narrowed to $21.7 million from $45.0 million in fiscal 2025, which included a $36.4 million loss from discontinued operations related to the Company’s former healthcare business."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company starts fiscal 2027 with no borrowings, substantial liquidity and a portfolio already producing income and cash.",
+        "quote": "We enter fiscal 2027 with no outstanding borrowings, substantial liquidity, a diversified portfolio that is already generating investment income and cash proceeds, and multiple opportunities to unlock value across our existing assets."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a pivotal year and points to substantial liquidity, no borrowings and multiple opportunities to unlock value."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1471727-0001493152-26-058209.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/0001493152-26-058209-index.htm",
+    "saved_at": "2026-12-25T06:12:21+08:00"
+  },
+  {
+    "cik": "783412",
+    "company": "DAILY JOURNAL CORP",
+    "accession": "0001437749-26-040702",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 27.0,
+        "unit": "USD millions",
+        "quote": "Total consolidated revenue for the fourth quarter of fiscal 2026 was $27.0 million, a 5.1% decrease from the $28.4 million reported in the prior-year quarter"
+      },
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Fourth-quarter revenue fell 5.1% to $27.0 million, because consulting revenue at Journal Technologies was lower than in a strong prior-year quarter.",
+        "quote": "Total consolidated revenue for the fourth quarter of fiscal 2026 was $27.0 million, a 5.1% decrease from the $28.4 million reported in the prior-year quarter, reflecting lower consulting revenue at Journal Technologies compared with a strong prior-year quarter."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says both operating businesses grew revenue in fiscal 2026 and cash from operations rose substantially.",
+        "quote": "Both of our operating businesses grew their revenues, we generated substantially more cash from operations, and we continued to invest in modernizing our products, systems and organizational capabilities."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "Full-year income from operations rose to $11.1 million from $9.5 million.",
+        "quote": "Consolidated income from operations for fiscal 2026 was $11.1 million, compared to $9.5 million in fiscal 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "profit",
+        "claim": "The CEO says net results were materially affected by market-value changes in the investment portfolio, not by the operating businesses.",
+        "quote": "As always, our consolidated reported net results were materially impacted by mark-to-market changes in our investment portfolio, which reflects broad market movements rather than the underlying performance of our operating businesses."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO describes another year of good progress, although not without its challenges, and says portfolio changes materially affected net results."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/783412-0001437749-26-040702.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/ex_1012224.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
+    "saved_at": "2026-12-25T06:12:21+08:00"
   }
 ]
