@@ -557,6 +557,15 @@
       "results_filings": 6,
       "new": 6,
       "offline": false
+    },
+    {
+      "run_at": "2026-12-26T06:12:19+08:00",
+      "start": "2026-12-24",
+      "end": "2026-12-25",
+      "hits": 0,
+      "results_filings": 0,
+      "new": 0,
+      "offline": false
     }
   ],
   "filings": {
@@ -62430,5 +62439,5 @@
       "first_seen": "2026-12-25T06:12:21+08:00"
     }
   },
-  "updated_at": "2026-12-25T06:12:21+08:00"
+  "updated_at": "2026-12-26T06:12:19+08:00"
 }
