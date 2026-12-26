@@ -11819,5 +11819,163 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-27T06:37:37+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-27-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 5,
+      "total": 7,
+      "failures": [
+        {
+          "name": "SAN JUAN BASIN ROYALTY TRUST company facts",
+          "detail": "HTTP 404 from data.sec.gov: the address was not found"
+        },
+        {
+          "name": "PermRock Royalty Trust company facts",
+          "detail": "HTTP 404 from data.sec.gov: the address was not found"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 7,
+      "checked": 7,
+      "rechecks": 7,
+      "confirmed": 0,
+      "mismatch": 0,
+      "cannot_check": 28
+    },
+    "companies": [
+      {
+        "cik": "1851484",
+        "company": "CITIUS ONCOLOGY, INC.",
+        "accession": "0001213900-26-126483",
+        "period_label": "preliminary unit sales for November 2026, no quarterly results",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "108516",
+        "company": "WORTHINGTON ENTERPRISES, INC.",
+        "accession": "0001193125-26-497549",
+        "period_label": "quarter ended 30 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "898293",
+        "company": "JABIL INC",
+        "accession": "0001628280-26-079456",
+        "period_label": "quarter ended 30 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "319655",
+        "company": "SAN JUAN BASIN ROYALTY TRUST",
+        "accession": "0001193125-26-502461",
+        "period_label": "monthly distribution declared 18 December 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 3
+        }
+      },
+      {
+        "cik": "1724009",
+        "company": "PermRock Royalty Trust",
+        "accession": "0001193125-26-502578",
+        "period_label": "monthly distribution declared 18 December 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 3
+        }
+      },
+      {
+        "cik": "33002",
+        "company": "ENNIS, INC.",
+        "accession": "0001193125-26-504523",
+        "period_label": "quarter ended 30 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1000230",
+        "company": "OPTICAL CABLE CORP",
+        "accession": "0001437749-26-040490",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      }
+    ],
+    "headline": "Checked 7 extractions: 0 figures confirmed, 0 mismatches, 28 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-27T06:12:21+08:00",
+      "watch_brief": "briefs/2026-12-27-watch.md",
+      "brief_says": 0,
+      "saved_for_run": 0,
+      "match": true
+    },
+    "offline": false
   }
 ]
