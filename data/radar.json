@@ -584,6 +584,15 @@
       "results_filings": 0,
       "new": 0,
       "offline": false
+    },
+    {
+      "run_at": "2026-12-29T06:12:24+08:00",
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "hits": 1,
+      "results_filings": 1,
+      "new": 1,
+      "offline": false
     }
   ],
   "filings": {
@@ -62455,7 +62464,23 @@
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/0001493152-26-058209-index.htm",
       "first_seen": "2026-12-25T06:12:21+08:00"
+    },
+    "0001193125-26-509687": {
+      "accession": "0001193125-26-509687",
+      "file_date": "2026-12-28",
+      "company": "Fidelity Private Credit Fund",
+      "tickers": [],
+      "cik": "1920453",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526509687/0001193125-26-509687-index.htm",
+      "first_seen": "2026-12-29T06:12:24+08:00"
     }
   },
-  "updated_at": "2026-12-28T06:12:14+08:00"
+  "updated_at": "2026-12-29T06:12:24+08:00"
 }
