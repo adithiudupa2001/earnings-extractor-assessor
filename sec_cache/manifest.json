@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T09:53:09+08:00",
+  "fetched_at": "2027-01-01T10:05:41+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,37 +16,37 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-31&enddt=2026-12-31",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 889 ms"
+      "detail": "HTTP 200, 1 KB in 515 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 164 ms"
+      "detail": "HTTP 200, 149 KB in 72 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 55 ms"
+      "detail": "HTTP 200, 156 KB in 43 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 37 ms"
+      "detail": "HTTP 200, 153 KB in 54 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 65 ms"
+      "detail": "HTTP 200, 3,175 KB in 84 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 106 ms"
+      "detail": "HTTP 200, 4,447 KB in 57 ms"
     },
     {
       "name": "Meta Platforms company facts",
@@ -58,25 +58,25 @@
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 395 KB in 143 ms"
+      "detail": "HTTP 200, 395 KB in 208 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 300 ms"
+      "detail": "HTTP 200, 3,975 KB in 383 ms"
     },
     {
       "name": "JABIL INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898293.json",
       "ok": true,
-      "detail": "HTTP 200, 3,854 KB in 369 ms"
+      "detail": "HTTP 200, 3,854 KB in 114 ms"
     },
     {
       "name": "ENNIS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000033002.json",
       "ok": true,
-      "detail": "HTTP 200, 3,207 KB in 380 ms"
+      "detail": "HTTP 200, 3,207 KB in 282 ms"
     }
   ],
   "files": [
